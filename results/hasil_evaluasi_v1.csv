@@ -1,0 +1,6 @@
+versi,model,split,macro_f1,accuracy,weighted_f1,macro_f1_ci95
+v1,baseline_logreg,validation,0.8405,0.8651,0.8659,
+v1,baseline_logreg,test,0.8273,0.8567,0.8584,0.8171-0.8370
+v1,pembanding_linsvm,validation,0.8467,0.8735,0.8724,
+v1,pembanding_linsvm,test,0.8379,0.8684,0.8675,0.8282-0.8478
+v1,selisih (pembanding_linsvm - baseline_logreg),test,0.0105,,,0.0048-0.0164

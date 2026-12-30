@@ -1,0 +1,34 @@
+judul,label_harapan,jenis,subset,pred_v1,pred_v2,conf_v1,conf_v2
+"Rupiah Menguat Tipis, IHSG Ditutup Naik di Akhir Pekan",finance,normal,uji_baru,finance,finance,0.9598,0.978
+Harga Emas Antam Turun Rp 5.000 per Gram Hari Ini,finance,normal,uji_baru,finance,finance,0.9073,0.9275
+"Cicilan KPR Naik, Ini Tips Mengatur Keuangan Keluarga",finance,normal,uji_baru,finance,finance,0.9568,0.969
+Resep Rendang Daging Empuk Anti Gagal untuk Hari Raya,food,normal,uji_baru,food,food,0.901,0.8996
+Tips Menyimpan Sayur Agar Tetap Segar Seminggu,food,normal,uji_baru,health,health,0.6033,0.8239
+"Kopi Susu Gula Aren Jadi Tren, Ini Cara Membuatnya di Rumah",food,normal,uji_baru,food,food,0.8845,0.9236
+Dokter Ingatkan Pentingnya Cuci Tangan untuk Cegah Diare pada Anak,health,normal,uji_baru,health,health,0.6989,0.7296
+"Vaksin Booster Disebut Aman untuk Lansia, Ini Penjelasan Dokter",health,normal,uji_baru,health,health,0.8737,0.8914
+Cara Menurunkan Kolesterol Tanpa Obat Menurut Ahli Gizi,health,normal,uji_baru,health,health,0.8943,0.9126
+"Penyanyi Papan Atas Umumkan Konser Tunggal, Tiket Ludes dalam Semenit",hot,normal,uji_baru,hot,hot,0.905,0.8212
+Film Horor Lokal Tembus 2 Juta Penonton dalam Sepekan,hot,normal,uji_baru,hot,hot,0.8953,0.9186
+Trailer Serial Drama Korea Terbaru Banjir Komentar Penggemar,hot,normal,uji_baru,hot,hot,0.931,0.9291
+Xiaomi Rilis Ponsel Baru dengan Baterai 6.000 mAh,inet,normal,uji_baru,inet,inet,0.9771,0.9931
+Peretas Bocorkan Data Jutaan Pengguna Aplikasi Belanja Online,inet,normal,uji_baru,inet,inet,0.9381,0.9466
+Jaringan 5G Mulai Menjangkau Kota-Kota Besar di Indonesia,inet,normal,uji_baru,inet,inet,0.8277,0.8464
+Polisi Tangkap Komplotan Pencuri Motor di Tangerang,news,normal,uji_baru,news,news,0.9829,0.9905
+"Banjir Rendam 500 Rumah di Kabupaten Bekasi, Warga Mengungsi",news,normal,uji_baru,news,news,0.9699,0.9823
+Presiden Resmikan Bendungan Baru di Nusa Tenggara Timur,news,normal,uji_baru,news,news,0.5476,0.5585
+"Honda Luncurkan City Hatchback Facelift, Ini Harganya",oto,normal,uji_baru,oto,oto,0.9355,0.9699
+"Motor Listrik Lokal Siap Dipasarkan, Jarak Tempuh 100 Km",oto,normal,uji_baru,oto,oto,0.8801,0.8043
+Ini Alasan Ban Motor Harus Diganti Setiap Tiga Tahun,oto,normal,uji_baru,oto,oto,0.9241,0.9305
+Timnas Indonesia Menang 2-0 atas Vietnam di Laga Kualifikasi,sport,normal,uji_baru,sport,sport,0.8971,0.9067
+Atlet Bulu Tangkis Ganda Putra Melaju ke Final Turnamen Asia,sport,normal,uji_baru,sport,sport,0.8944,0.9153
+Pelari Muda Pecahkan Rekor Nasional 10 Km,sport,normal,uji_baru,news,news,0.4445,0.401
+Pantai Tersembunyi di Lombok Ini Cocok untuk Liburan Akhir Pekan,travel,normal,uji_baru,travel,travel,0.9674,0.9745
+Tips Memilih Hotel Murah Dekat Stasiun di Bandung,travel,normal,uji_baru,travel,travel,0.8196,0.8277
+Desa Wisata di Bali Tawarkan Pengalaman Membuat Canang,travel,normal,uji_baru,travel,travel,0.9598,0.9604
+"HARGA BBM NAIK MULAI BESOK, INI DAFTAR LENGKAPNYA",finance,sulit: huruf kapital semua,uji_baru,finance,finance,0.9259,0.9362
+"Tidak Benar Vaksin Menyebabkan Kemandulan, Ini Kata Ahli",health,sulit: negasi,uji_baru,health,health,0.8531,0.8936
+"Kopi Kenangan Jaya Buka Gerai Baru, Tawarkan Menu Matcha Latte",food,sulit: nama merek baru,uji_baru,food,food,0.8194,0.8618
+Gempa Guncang Lombok,news,sulit: judul sangat pendek,uji_baru,news,news,0.8535,0.7819
+"Gegara Ngantuk, Sopir Truk Nabrak Warung di Pinggir Jalan",news,sulit: bahasa gaul,uji_baru,oto,news,0.4583,0.4989
+"Mobil Listrik Tidak Butuh Oli Mesin, Benarkah?",oto,sulit: negasi,uji_baru,oto,oto,0.943,0.9769

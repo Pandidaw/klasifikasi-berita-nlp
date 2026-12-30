@@ -1,0 +1,43 @@
+{
+  "version": "v1",
+  "seed": 42,
+  "task": "klasifikasi kategori judul berita (9 kelas)",
+  "representation": "TF-IDF kata 1-2 gram, min_df=3, sublinear_tf, L2, tanpa stemming (setara UTS)",
+  "baseline": {
+    "model": "LogisticRegression",
+    "C": 10.0,
+    "class_weight": "balanced",
+    "max_iter": 1000
+  },
+  "pembanding": {
+    "model": "LinearSVC + CalibratedClassifierCV(sigmoid, cv=5)",
+    "C": 0.5,
+    "class_weight": "balanced"
+  },
+  "deployed_model": "pembanding_linsvm_kalibrasi",
+  "selection_rule": "macro-F1 tertinggi pada validation",
+  "validation": {
+    "baseline_logreg": {
+      "val_macro_f1": 0.8405,
+      "val_accuracy": 0.8651
+    },
+    "pembanding_linsvm_kalibrasi": {
+      "val_macro_f1": 0.8467,
+      "val_accuracy": 0.8735
+    }
+  },
+  "abstain_threshold": 0.0,
+  "preprocessing": "src/preprocess.py (mask_pii, normalisasi, _angka_, stopword kecuali negasi dan kata tanya)",
+  "data_source": {
+    "repo": "ibamibrahim/dataset-judul-berita-indonesia",
+    "commit": "ec18e5eba504dee934687a85951edc1acae97b92",
+    "sha256": "cf2d5ca4bff1d552ea0edba5119b73d6205b2846bf1f5fed4bbb4385f0352f84"
+  },
+  "split": "data/split_indices.csv (seed 42; 72.079/9.011/9.011)",
+  "libraries": {
+    "python": "3.12.3",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6"
+  }
+}

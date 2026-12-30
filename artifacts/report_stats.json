@@ -1,0 +1,297 @@
+{
+  "raw": {
+    "n_rows": 91017,
+    "n_blank_title": 0,
+    "n_exact_duplicates_title_category": 100,
+    "n_unique_titles": 90886,
+    "n_placeholder_url": 5640,
+    "label_counts": {
+      "news": 32360,
+      "hot": 16330,
+      "finance": 14168,
+      "travel": 6466,
+      "inet": 5640,
+      "health": 4919,
+      "oto": 4383,
+      "food": 4315,
+      "sport": 2436
+    },
+    "imbalance_ratio_max_min": 13.28,
+    "date_min": "2020-01-01",
+    "date_max": "2020-06-13",
+    "words": {
+      "count": 91017.0,
+      "mean": 9.28,
+      "std": 1.89,
+      "min": 1.0,
+      "25%": 8.0,
+      "50%": 9.0,
+      "75%": 11.0,
+      "max": 20.0
+    },
+    "chars": {
+      "count": 91017.0,
+      "mean": 60.36,
+      "std": 11.16,
+      "min": 4.0,
+      "25%": 53.0,
+      "50%": 62.0,
+      "75%": 69.0,
+      "max": 107.0
+    },
+    "pii_in_titles": {
+      "email": 0,
+      "url": 2,
+      "phone_08": 0,
+      "digits_16_nik": 0
+    },
+    "covid_related_share_by_label": {
+      "finance": 0.205,
+      "food": 0.096,
+      "health": 0.577,
+      "hot": 0.124,
+      "inet": 0.201,
+      "news": 0.298,
+      "oto": 0.183,
+      "sport": 0.114,
+      "travel": 0.198
+    },
+    "covid_related_share_all": 0.234
+  },
+  "cleaning_steps": {
+    "drop_blank_title": 0,
+    "drop_exact_duplicates_same_label": 100,
+    "titles_with_conflicting_labels": 32,
+    "drop_rows_conflicting_labels": 64,
+    "examples_conflicting": [
+      [
+        "1 WNI ABK Diamond Princess Dicurigai COVID-19, Diisolasi di RS Persahabatan",
+        "health"
+      ],
+      [
+        "1 WNI ABK Diamond Princess Dicurigai COVID-19, Diisolasi di RS Persahabatan",
+        "news"
+      ],
+      [
+        "11 Orang Kontak Langsung dengan WN Jepang di Bali Negatif Corona",
+        "health"
+      ],
+      [
+        "11 Orang Kontak Langsung dengan WN Jepang di Bali Negatif Corona",
+        "news"
+      ],
+      [
+        "4 Orang yang Kontak dengan WN Jepang di Amigos Ikut Diisolasi",
+        "health"
+      ],
+      [
+        "4 Orang yang Kontak dengan WN Jepang di Amigos Ikut Diisolasi",
+        "news"
+      ]
+    ],
+    "drop_lt2_tokens_after_cleaning": 13,
+    "examples_dropped_short": [
+      "Tando",
+      "Karma",
+      "Alien",
+      "Tulah",
+      "Ayah...",
+      "Perjuangan...",
+      "Masih Jauh...",
+      "Yang Tersisa..."
+    ],
+    "drop_same_clean_text_same_label": 739,
+    "clean_texts_with_conflicting_labels": 0,
+    "drop_rows_clean_conflict": 0
+  },
+  "after_cleaning": {
+    "n_rows": 90101,
+    "label_counts": {
+      "news": 31960,
+      "hot": 16279,
+      "finance": 14057,
+      "travel": 6445,
+      "inet": 5620,
+      "health": 4618,
+      "oto": 4374,
+      "food": 4314,
+      "sport": 2434
+    },
+    "imbalance_ratio_max_min": 13.13,
+    "n_unique_clean_texts": 90101
+  },
+  "split": {
+    "seed": 42,
+    "method": "StratifiedGroupKFold(10) lalu StratifiedGroupKFold(9); grup = teks bersih identik",
+    "n_groups": 90101,
+    "sizes": {
+      "train": 72079,
+      "test": 9011,
+      "val": 9011
+    },
+    "label_dist": {
+      "test": {
+        "finance": 1406,
+        "food": 432,
+        "health": 462,
+        "hot": 1628,
+        "inet": 562,
+        "news": 3196,
+        "oto": 437,
+        "sport": 243,
+        "travel": 645
+      },
+      "train": {
+        "finance": 11245,
+        "food": 3451,
+        "health": 3694,
+        "hot": 13023,
+        "inet": 4496,
+        "news": 25568,
+        "oto": 3500,
+        "sport": 1947,
+        "travel": 5155
+      },
+      "val": {
+        "finance": 1406,
+        "food": 431,
+        "health": 462,
+        "hot": 1628,
+        "inet": 562,
+        "news": 3196,
+        "oto": 437,
+        "sport": 244,
+        "travel": 645
+      }
+    },
+    "label_share_pct": {
+      "train": {
+        "news": 35.47,
+        "hot": 18.07,
+        "finance": 15.6,
+        "travel": 7.15,
+        "inet": 6.24,
+        "health": 5.12,
+        "oto": 4.86,
+        "food": 4.79,
+        "sport": 2.7
+      },
+      "val": {
+        "news": 35.47,
+        "hot": 18.07,
+        "finance": 15.6,
+        "travel": 7.16,
+        "inet": 6.24,
+        "health": 5.13,
+        "oto": 4.85,
+        "food": 4.78,
+        "sport": 2.71
+      },
+      "test": {
+        "news": 35.47,
+        "hot": 18.07,
+        "finance": 15.6,
+        "travel": 7.16,
+        "inet": 6.24,
+        "health": 5.13,
+        "oto": 4.85,
+        "food": 4.79,
+        "sport": 2.7
+      }
+    },
+    "month_dist": {
+      "test": {
+        "2020-01": 1648,
+        "2020-02": 1605,
+        "2020-03": 1741,
+        "2020-04": 1686,
+        "2020-05": 1594,
+        "2020-06": 737
+      },
+      "train": {
+        "2020-01": 12956,
+        "2020-02": 12936,
+        "2020-03": 14419,
+        "2020-04": 13038,
+        "2020-05": 12903,
+        "2020-06": 5827
+      },
+      "val": {
+        "2020-01": 1641,
+        "2020-02": 1589,
+        "2020-03": 1839,
+        "2020-04": 1639,
+        "2020-05": 1597,
+        "2020-06": 706
+      }
+    },
+    "group_overlap": {
+      "train&val": 0,
+      "train&test": 0,
+      "val&test": 0
+    }
+  },
+  "representation": {
+    "type": "TF-IDF",
+    "params": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 3,
+      "sublinear_tf": true,
+      "norm": "l2",
+      "tokenizer": "split spasi pada text_clean (tanpa stemming)"
+    },
+    "vocab_size": 42554,
+    "n_unigrams": 15305,
+    "n_bigrams": 27249,
+    "shapes": {
+      "train": [
+        72079,
+        42554
+      ],
+      "val": [
+        9011,
+        42554
+      ],
+      "test": [
+        9011,
+        42554
+      ]
+    },
+    "nnz_per_row_train": 10.882961750301753,
+    "sparsity_train": 0.999744255258018,
+    "oov_unigram_rate": {
+      "val": 0.044391754838002305,
+      "test": 0.04237137505298131
+    },
+    "rows_with_zero_features": {
+      "train": 4,
+      "val": 1,
+      "test": 0
+    }
+  },
+  "leakage_check": {
+    "n_terms_only_in_val_or_test": 2370,
+    "examples": [
+      "108mp",
+      "10x",
+      "10yearswithinfinite",
+      "128gb",
+      "13.600an",
+      "150r",
+      "180cc",
+      "30gb",
+      "388cc",
+      "3kg"
+    ],
+    "any_in_vocab": false
+  },
+  "token_stats": {
+    "mean": 8.118722322726718,
+    "max": 15,
+    "stem_changes_vocab": 9178,
+    "unique_clean_tokens": 32562
+  }
+}

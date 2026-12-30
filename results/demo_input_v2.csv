@@ -1,0 +1,7 @@
+input,harapan,ok,pred,conf,status,ms
+Harga Emas Antam Turun Rp 5.000 per Gram Hari Ini,finance,True,finance,0.9275,yakin,9.77
+Timnas Indonesia Menang 2-0 atas Vietnam di Laga Kualifikasi,sport,True,sport,0.9067,yakin,2.08
+"Tidak Benar Vaksin Menyebabkan Kemandulan, Ini Kata Ahli",health,True,health,0.8936,yakin,1.82
+,,False,,,Judul kosong. Ketik judul berita terlebih dahulu.,0.0
+   ,,False,,,Judul kosong. Ketik judul berita terlebih dahulu.,0.0
+12345 !!!,,False,,,Teks tidak mengandung huruf. Masukkan judul berita berbahasa Indonesia.,0.0

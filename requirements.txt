@@ -1,0 +1,14 @@
+# Diuji dengan Python 3.12.3. scikit-learn dikunci karena berkas model (.joblib) dibuat dengan versi ini.
+scikit-learn==1.9.1
+joblib>=1.4
+numpy>=1.26
+pandas>=2.2
+scipy>=1.11
+matplotlib>=3.8
+PySastrawi==1.2.1
+streamlit>=1.40
+# hanya untuk notebook
+jupyter
+nbformat
+nbconvert
+ipykernel

@@ -1,0 +1,11 @@
+{
+  "finance": 0,
+  "food": 1,
+  "health": 2,
+  "hot": 3,
+  "inet": 4,
+  "news": 5,
+  "oto": 6,
+  "sport": 7,
+  "travel": 8
+}

@@ -1,0 +1,7 @@
+varian,n_fitur,val_macro_f1,val_accuracy,detik
+"A. Default UTS (kata 1-2 gram, tanpa stemming)",42554,0.8487,0.8737,2.8
+B. Dengan stemming Sastrawi,41035,0.842,0.8703,2.8
+C. Unigram saja,15305,0.8352,0.8619,1.7
+D. Tanpa token _angka_,41590,0.8458,0.8716,2.8
+E. N-gram karakter saja (2-5),91005,0.8416,0.8694,17.0
+F. Gabungan kata (1-2) + karakter (2-5),133559,0.8582,0.8835,18.4

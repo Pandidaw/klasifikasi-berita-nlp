@@ -1,0 +1,204 @@
+[
+  {
+    "row_id": 20,
+    "split": "train",
+    "label": "finance",
+    "title_raw": "Jakarta Banjir (Lagi), Gubernur Tak Kerjanisasi!",
+    "text_clean": "jakarta banjir gubernur tidak kerjanisasi",
+    "n_nonzero": 9,
+    "features": [
+      [
+        "banjir gubernur",
+        0.434
+      ],
+      [
+        "kerjanisasi",
+        0.425
+      ],
+      [
+        "tidak kerjanisasi",
+        0.425
+      ],
+      [
+        "gubernur tidak",
+        0.417
+      ],
+      [
+        "jakarta banjir",
+        0.343
+      ],
+      [
+        "gubernur",
+        0.249
+      ],
+      [
+        "jakarta",
+        0.196
+      ],
+      [
+        "banjir",
+        0.193
+      ],
+      [
+        "tidak",
+        0.147
+      ]
+    ],
+    "oov_unigrams": []
+  },
+  {
+    "row_id": 18487,
+    "split": "train",
+    "label": "health",
+    "title_raw": "Studi Mengatakan COVID-19 Tidak Menular ke Janin",
+    "text_clean": "studi mengatakan covid _angka_ tidak menular janin",
+    "n_nonzero": 9,
+    "features": [
+      [
+        "tidak menular",
+        0.464
+      ],
+      [
+        "janin",
+        0.431
+      ],
+      [
+        "_angka_ tidak",
+        0.394
+      ],
+      [
+        "menular",
+        0.388
+      ],
+      [
+        "studi",
+        0.369
+      ],
+      [
+        "covid _angka_",
+        0.24
+      ],
+      [
+        "covid",
+        0.239
+      ],
+      [
+        "tidak",
+        0.174
+      ],
+      [
+        "_angka_",
+        0.111
+      ]
+    ],
+    "oov_unigrams": [
+      "mengatakan"
+    ]
+  },
+  {
+    "row_id": 3,
+    "split": "test",
+    "label": "finance",
+    "title_raw": "OJK Siapkan Stimulus Ekonomi Antisipasi Dampak Corona",
+    "text_clean": "ojk siapkan stimulus ekonomi antisipasi dampak corona",
+    "n_nonzero": 10,
+    "features": [
+      [
+        "stimulus ekonomi",
+        0.452
+      ],
+      [
+        "antisipasi dampak",
+        0.429
+      ],
+      [
+        "stimulus",
+        0.355
+      ],
+      [
+        "dampak corona",
+        0.312
+      ],
+      [
+        "ojk",
+        0.305
+      ],
+      [
+        "antisipasi",
+        0.281
+      ],
+      [
+        "dampak",
+        0.274
+      ],
+      [
+        "siapkan",
+        0.255
+      ],
+      [
+        "ekonomi",
+        0.251
+      ],
+      [
+        "corona",
+        0.113
+      ]
+    ],
+    "oov_unigrams": []
+  },
+  {
+    "row_id": 32,
+    "split": "val",
+    "label": "finance",
+    "title_raw": "Diskon Tiket Pesawat 3 Bulan, Menhub: Bisa Diperpanjang",
+    "text_clean": "diskon tiket pesawat _angka_ bulan menhub diperpanjang",
+    "n_nonzero": 11,
+    "features": [
+      [
+        "pesawat _angka_",
+        0.421
+      ],
+      [
+        "diskon tiket",
+        0.401
+      ],
+      [
+        "tiket pesawat",
+        0.332
+      ],
+      [
+        "diperpanjang",
+        0.308
+      ],
+      [
+        "diskon",
+        0.306
+      ],
+      [
+        "menhub",
+        0.296
+      ],
+      [
+        "tiket",
+        0.284
+      ],
+      [
+        "_angka_ bulan",
+        0.264
+      ],
+      [
+        "pesawat",
+        0.25
+      ],
+      [
+        "bulan",
+        0.234
+      ],
+      [
+        "_angka_",
+        0.095
+      ]
+    ],
+    "oov_unigrams": []
+  }
+]

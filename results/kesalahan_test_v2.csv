@@ -1,0 +1,1068 @@
+row_id,label,pred,conf,true_conf,title_raw
+77735,oto,news,0.99,0.007,12 Hari Larangan Mudik: Polda Metro Putar Balik 12.512 Kendaraan
+70037,news,hot,0.986,0.005,Ini Kronologi Kasus Dugaan Penganiayaan Nikita Mirzani
+77958,oto,sport,0.986,0.007,Kemungkinan Rossi-Lorenzo Duet Lagi di MotoGP
+40618,inet,news,0.98,0.002,Kasus Ilham Bintang Jadi Contoh Sanksi Pidana Berat di RUU PDP
+21185,health,news,0.977,0.001,"Mobilitas Warga Meningkat, IDI Minta Masyarakat Tetap di Rumah"
+72238,news,finance,0.977,0.018,"Iuran Batal Naik, DPR Minta BPJS Kesehatan Hitung Ulang Defisit"
+42387,inet,oto,0.975,0.006,Pemasok Tesla Bikin Baterai Mobil Bisa Jalan 2 Juta Kilometer
+47028,news,finance,0.974,0.01,Pertamina Jamin Ketersediaan Stok BBM & LPG Jelang Lebaran Aman
+68150,news,finance,0.972,0.02,Pertamina Pastikan Pasokan BBM dan LPG Cukup Selama Ramadhan
+54038,news,finance,0.969,0.004,"Di Tengah Ancaman Corona, PLN Tetap Siaga Jaga Pasokan Listrik"
+79450,oto,news,0.968,0.021,"Ditilang karena Tak Nyalakan Lampu Motor, Mahasiswa UKI Gugat ke MK"
+62022,news,finance,0.967,0.02,Erick Thohir Cek Kesiapan RS Pertamina Jaya Lawan Virus Corona
+4690,finance,news,0.964,0.008,KLHK Tangkap Jaringan Peredaran Kayu Ilegal di Sumsel dan Jambi
+9938,finance,oto,0.963,0.014,"Ada Ganjil-Genap Sepeda Motor di Jakarta, Ojol Kena?"
+9886,finance,food,0.962,0.021,Dapur Penjual Makanan Kantin Sekolah Tak Lagi Ngebul karena Corona
+62374,news,finance,0.962,0.033,"Bos Jiwasraya Dipolisikan, Kementerian BUMN Pasang Badan"
+1838,finance,oto,0.96,0.034,Pabrik VW Hingga Toyota di Eropa Siap Kembali Beroperasi
+7118,finance,news,0.96,0.025,Rektor Unpad Serahkan Masukan Terkait Omnibus Law ke Pemerintah
+57022,news,food,0.957,0.026,"Bagikan Makanan ke Tenaga Medis, Cara Restoran Ini Tetap Eksis"
+7937,finance,news,0.955,0.02,"Diminta Kejagung, BPN Blokir Aset Tanah Benny Tjokro"
+61472,news,finance,0.953,0.03,Pasokan LPG 3 Kg di Garut Ditambah 50 %
+55938,news,inet,0.953,0.002,"Asteroid 1997 BQ Dekati Bumi Hari Ini, Berbahaya Nggak Ya?"
+22038,health,hot,0.952,0.014,Penulis Lagu Havana Akui Dirinya Positif Corona
+4381,finance,news,0.951,0.028,Moeldoko soal Natuna: Kedaulatan Tidak Bisa Dinegosiasikan!
+89404,travel,food,0.95,0.03,Turis Bertahan Hidup dengan Minum Air Hujan dan Makan Kelapa
+55254,news,finance,0.95,0.008,Mau Buka Waralaba Pendidikan dari Korea? Ini Biaya Lisensinya
+72350,news,finance,0.947,0.028,"Dampak Corona, Aktivitas Ekspor-Impor Produk Unggulan Desa Terganggu"
+46268,news,finance,0.946,0.041,Cara Pekerja Bank Jual Data Nasabah dari OJK untuk Bobol Rekening
+8642,finance,news,0.946,0.029,Jokowi dan Para Menteri Tak Gelar Open House saat Lebaran
+23236,health,news,0.946,0.01,"Tak Semua Pasien Positif Corona Dirawat di RS, Ini Penjelasan Pemerintah"
+65275,news,oto,0.944,0.04,Rekaman CCTV Truk Terguling Hantam 7 Mobil di Rest Area Cipularang
+3504,finance,inet,0.944,0.024,"Sosok William Tanuwijaya, CEO Tokopedia yang Kirim Surat ke Pengguna"
+23658,hot,news,0.942,0.037,Pemasok Sabu Aulia Farhan Merupakan Seorang Napi
+80166,oto,sport,0.942,0.042,Uccio Bocorkan Masa Depan Valentino Rossi: Gabung Petronas Yamaha Musim Depan
+1589,finance,news,0.941,0.002,Warga 2 Kabupaten di Kalsel Kini Bersua Tanpa Harus Seberangi Sungai
+595,finance,travel,0.941,0.054,"Imbas Corona, 20.000 Turis Batal Liburan ke Bali"
+70271,news,finance,0.94,0.05,"Jokowi Larang Mudik, Luhut: Tol Tak Ditutup tapi Dibatasi"
+84711,travel,finance,0.938,0.012,"Curhat Agen Travel: Sudah Jatuh Tertimpa Tangga, Ancaman PHK"
+42134,inet,finance,0.938,0.035,Indosat Bicara Soal PHK 677 Karyawan ke DPR
+77616,news,hot,0.936,0.005,Seputar Meghan Markle-Harry yang Mundur dari Kerajaan Inggris
+6186,finance,oto,0.936,0.056,"Mana Lebih Hemat di Kantong, Mobil Listrik atau yang Pakai BBM?"
+9947,finance,hot,0.936,0.009,"Bioskop Terbuka, Alternatif Nonton Film di Era New Normal"
+66810,news,finance,0.934,0.029,Curhat Pedagang Bunga Makam Penghasilan Anjlok Gegara Corona
+19100,health,news,0.934,0.018,"Masker dan Pembersih Tangan Langka di Kota Milan, WNI Minta Bantuan"
+78630,oto,finance,0.931,0.05,"Lebaran Tinggal 4 Bulan, Pemerintah Harus Genjot Pembangunan Rest Area Tol"
+21422,health,news,0.928,0.045,"WNI Pasien Corona Meninggal di Singapura, Sempat Dirawat di Indonesia"
+37233,hot,news,0.928,0.003,Kenangan Bersejarah Graha Bhakti Budaya yang Dibongkar Demi Revitalisasi TIM
+81841,oto,news,0.925,0.069,"Pemobil Kabur Usai Isi Bensin Lalu Tabrak Ojol, Polisi: Sopir Mabuk"
+2598,finance,news,0.923,0.019,"Terima Draf RUU Cilaka, Puan: DPR Belum Tahu Isinya"
+2915,finance,news,0.922,0.046,Penampakan Sawah Rusak Usai Diterjang Banjir Bandang di Lebak
+20303,health,news,0.922,0.019,Kata Jokowi Soal Mahasiswa RI yang Terisolasi di Wuhan
+61766,news,finance,0.921,0.074,"Diperiksa Terkait Jiwasraya, Direktur Hanson Dicecar soal Surat Utang"
+89650,travel,hot,0.921,0.014,Foto: Laba-laba Raksasa Bernama Dwayne 'The Rock' Johnson
+20440,health,news,0.92,0.034,"Wali Kota Depok Sebut Wudu Bisa Tangkal Virus, Ini Faktanya"
+52924,news,health,0.92,0.006,"Corona di AS Tak Tertangkal, Trump Tuding WHO Gagal"
+7918,finance,news,0.918,0.079,Anggota DPRD DKI Ungkap Kejanggalan Kontraktor Proyek Monas
+85603,travel,hot,0.918,0.058,"Realitas di Film 'Parasite', Kesenjangan Itu Nyata di Korea"
+22905,health,news,0.917,0.064,"Kasus Positif Corona di RI Melonjak Jadi 69, Meninggal 4 Orang"
+7604,finance,news,0.917,0.033,"Polemik Natuna-China: TNI Siap Tempur, Prabowo Cool"
+57268,news,travel,0.917,0.061,Dokter Ida Ayu Gantung Diri di Hotel Bali
+80888,oto,news,0.916,0.019,Uji Coba Penataan Parkir Angkot di Stasiun Tanah Abang
+47046,news,inet,0.913,0.01,"Kirim THR dengan Fitur Gift Card Lebaran LinkAja, Ini Caranya"
+79350,oto,news,0.911,0.0,"Tertidur di Atas Rel, 15 Pemudik Jalan Kaki Tewas Terlindas Kereta"
+5430,finance,travel,0.91,0.071,Hore! Hotel dan Restoran di 10 Tempat Wisata Ini Bebas Pajak
+45944,news,hot,0.909,0.084,"Tes Rambut Ririn Ekawati Negatif Narkoba, Polisi: Terima Kasih Sudah Kooperatif"
+69269,news,travel,0.909,0.006,"Cegah Corona, RI Larang Masuk Traveler dari Iran, Italia, dan Korsel"
+59359,news,finance,0.908,0.086,Pertamina Ajak Desa hingga Koperasi Buka Pertashop
+68578,news,travel,0.908,0.086,"Terjebak Badai di Laut, Kapal Wisata di Labuan Bajo Tenggelam"
+79880,oto,inet,0.908,0.033,"Elon Musk Bagi-bagi Ventilator Gratis ke Seluruh Dunia, Free Ongkir!"
+423,finance,news,0.907,0.052,"Pemprov DKI Masih Izinkan Sebagian Pekerja Ngantor, tapi..."
+64227,news,sport,0.904,0.03,"Penerbangan ke Papua Ditutup, 250 Atlet PON Terhambat Pulang"
+23076,health,news,0.904,0.004,"Warga Membandel Tak Mau Diam di Rumah, IDI Desak Aparat Turun Tangan"
+44591,inet,hot,0.904,0.042,Spotify Hapus Batas Limit Simpan Lagu
+13946,finance,news,0.903,0.082,Ciputra Group Bangun Kampus Berkapasitas 5000 Mahasiswa di Tangerang
+79358,oto,finance,0.903,0.009,"Ingat! Mudik Tetap Dilarang, Berikut Syarat Ketat Diperbolehkan ke Luar Kota"
+11475,finance,news,0.902,0.007,Djarum Sumbang APD ke Rumah Sakit di Jatim
+45151,inet,news,0.902,0.031,Zakat Fitrah Lebih Aman dan Praktis Lewat Warung GrabKios
+19463,health,oto,0.902,0.001,"Ojol Mulai Narik Lagi, Penumpang Belum Terbiasa Bawa Helm Sendiri"
+8108,finance,news,0.901,0.05,"Benny Tjokro, Cucu Pendiri Batik Keris yang Ditahan Kejagung"
+86438,travel,finance,0.897,0.079,Startup Ini Bantu Pekerja Hotel-Restoran Dapat Kartu Pra Kerja
+19403,health,news,0.896,0.045,Beda Pola Karantina WNI ABK Diamond Princess dan World Dream
+20259,health,hot,0.893,0.06,"Medina Zein Klaim Konsumsi Obat Bipolar, Mungkinkah Pakai Amfetamin?"
+48435,news,health,0.893,0.003,Setiap Penyakit Ada Obatnya
+78364,oto,hot,0.893,0.034,"Pandemi Corona, Tom Cruise Malah Sibuk Belajar Wheelie"
+3329,finance,news,0.892,0.014,Korban Banjir Konawe Utara Mulai Tempati Huntara
+41017,inet,health,0.891,0.031,Negara yang Punya Imunisasi BCG Lebih 'Kebal' Virus Corona
+12185,finance,news,0.891,0.015,"Pacu Integrasi, Anies Singgung Kesalahan Pembangunan Masa Lalu"
+15880,food,hot,0.89,0.067,"Dengan Lobak dan Buah, Seniman Ini Buat Karya Seni Organik"
+18587,health,news,0.89,0.073,Viral Video Warga Mamuju Berikan Semangat pada Pasien Diduga Positif Corona
+19322,health,food,0.889,0.004,"Rendah Gula, Ini 3 Makanan Nikmat Buat Diabetesi Saat Buka Puasa"
+50001,news,finance,0.888,0.085,Mantan Komite BPH Migas Luncurkan Buku soal Arah Bisnis Energi di RI
+64754,news,food,0.888,0.064,"Gugas COVID-19 Lampung Buat Dapur Umum, Sediakan 1.000 Makanan Sehari"
+59850,news,finance,0.887,0.006,BRI Bantu 38.800 UMKM Kembangkan Usaha Lewat Aplikasi
+45309,inet,hot,0.886,0.061,"I'll Be Back! Bukan Terminator, Ada Robot Mirip Arnold Schwarzenegger"
+40182,inet,travel,0.885,0.03,Ragam Aksi Nyeleneh Warga Dunia Lindungi Diri dari Corona
+61323,news,finance,0.885,0.08,"Temui Wapres, AFSI Pamer Potensi Fintech Solusi Keuangan Syariah"
+1893,finance,news,0.885,0.016,"Baru Dibuka, RS Corona di Pulau Galang Sudah Terisi 40 Pasien"
+68951,news,finance,0.884,0.105,Erick Thohir Pastikan RS BUMN di Daerah Punya Ruang Isolasi Hadapi Corona
+79365,oto,finance,0.883,0.007,Leasing Pertimbangkan Beri Kelonggaran untuk Nasabah Terdampak Corona
+3556,finance,inet,0.883,0.096,Pegawai Twitter akan WFH Selamanya
+77301,news,hot,0.883,0.105,"Ditangkap Terkait Narkoba, Medina Zein Direhabilitasi 3 Bulan"
+53959,news,travel,0.88,0.059,"Siapkan Boeing 777, China Berencana Jemput Warganya di Bali"
+20414,health,news,0.879,0.11,Cerita Tim Medis di Jaksel Tangani Korban Banjir yang Kesurupan
+70263,news,finance,0.878,0.058,"Mudik Dilarang, Luhut: Orang Tak Dibolehkan Keluar dan Masuk Jabodetabek"
+22596,health,food,0.877,0.113,"Enak Sih, tapi 3 Makanan Khas Lebaran Ini Bikin Kolesterol Naik"
+29893,hot,finance,0.877,0.003,"Bisnis Influencer Tergerus Corona, Pendapatan YouTuber Ini Turun"
+32550,hot,news,0.876,0.085,CEO Agensi The East Light Dihukum 8 Bulan Penjara atas Kasus Penganiayaan
+4556,finance,oto,0.875,0.072,New Normal di SPBU: Isi BBM Jangan Keluar Mobil
+54226,news,inet,0.873,0.0,"Netizen Penasaran, George Floyd Itu Siapa Masuk Google Trend"
+26267,hot,food,0.873,0.076,"Bantu Warga, Pangeran Harry Kirimkan Makanan ke Rumah-rumah"
+81834,oto,news,0.872,0.103,"Cegah Corona, Pelanggar Lalin Diminta Bersihkan Uang Denda Tilang"
+7029,finance,news,0.871,0.09,Aksi Petugas Bertaruh Nyawa Perbaiki Kabel Listrik di Tower Sutet
+22034,health,news,0.869,0.034,Komunitas Tuna Rungu RI Kritik Penyampaian Informasi Virus Corona
+42325,inet,news,0.868,0.037,"Sebut WNI ABK World Dream 'Duta Imunitas Corona', Menkes Dicibir Netizen"
+86401,travel,food,0.867,0.072,"Katanya, Ini Nasi Uduk yang Enak di Jakarta"
+413,finance,travel,0.865,0.01,Wishnutama Beberkan Rumitnya Siapkan Hotel untuk Tenaga Medis
+71744,news,finance,0.865,0.115,Kemenhub Cek Kesiapan Bandara Adi Soemarmo Hadapi Momen Lebaran
+21325,health,hot,0.865,0.031,Keyboardis Bon Jovi Umumkan Dirinya Positif Corona
+64960,news,finance,0.864,0.059,"Mereka Pejuang Ekonomi, Kartini Masa Kini"
+19916,health,news,0.862,0.044,Daftar Wilayah Zona Hijau Corona di 23 Provinsi Indonesia
+52977,news,finance,0.862,0.011,"May Day, 1000 Buruh Rapid Test COVID-19 Gratis"
+45650,news,finance,0.861,0.087,9.952 Warga Lahat Dapat Jaminan Iuran BPJS Kesehatan
+84863,travel,food,0.86,0.122,"Nikmatnya Sate Klathak Pak Pong, Kuliner Jogja yang Bikin Nagih"
+45261,inet,sport,0.859,0.075,Liverpool Terus Menang Ramai Jadi Bahasan
+37097,hot,oto,0.859,0.108,"Deretan Mobilnya Rusak karena Banjir, Parto Beralih ke Taksi Online"
+63690,news,travel,0.859,0.068,"Kecewa Tak Diberi Upah, Buruh Bangunan Rusak Tugu Ikon Wisata Raja Ampat"
+2767,finance,news,0.858,0.005,Ojek Gerobak Jadi Andalan Warga Terobos Banjir di Grogol
+87550,travel,inet,0.858,0.033,Satelit LAPAN Tangkap Citra Sepinya Penyeberangan Bali
+22881,health,food,0.858,0.059,Label 'Sehat' pada Makanan Cepat Saji Bisa Menyesatkan
+19664,health,news,0.857,0.095,"Positif Corona, Kakek-Nenek Ini Meninggal Sambil Berpegangan Tangan"
+55866,news,health,0.857,0.024,5 Fakta Siti Fadilah yang Blak-blakan soal Konspirasi dan Corona
+41301,inet,health,0.856,0.096,Ilmuwan Kritik WHO Soal Klaim Penularan OTG Corona Jarang Terjadi
+21623,health,news,0.856,0.032,Fakta di Balik Motif Batik 'Corona' yang Dipakai Jubir Pemerintah
+23173,health,finance,0.856,0.005,"Iuran Naik, BPJS Tawarkan 4 Layanan Baru"
+6203,finance,news,0.855,0.143,"Soal Dugaan Korupsi Asabri Rp 10 T, Mahfud Md: Dari Sumber Kompeten"
+49381,news,health,0.855,0.102,Kok WN Jepang Positif Corona Tak Terdeteksi di Bandara RI? Ini Kata Menkes
+76776,news,finance,0.853,0.077,"Pinggir Tol Cipularang Longsor, Kendaraan Masih Aman Melintas"
+18052,food,hot,0.852,0.127,"Tepis Isu Soal Cerai, Raul Lemos dan KD Pamer Foto Mesra Saat Kulineran"
+22166,health,news,0.852,0.058,"Seperti DKI, 5 Negara Ini Juga Tutup Sekolah karena Corona"
+7909,finance,news,0.851,0.127,"Komisi VI DPR Ikutan Bentuk Panja, Bikin Usulan Selamatkan Jiwasraya"
+2458,finance,travel,0.851,0.044,Bandara Semarang Akan Buka Semua Penerbangan Domestik
+80039,oto,inet,0.85,0.11,"Bohongi Google Maps, Pria Ini Bikin Jalanan Sepi Terlihat Macet di Aplikasi"
+16667,food,hot,0.849,0.08,Momo Twice Ungkap Kalau Ia Doyan Banget Babat Sapi
+64284,news,hot,0.848,0.08,Jejak Ratu Elizabeth I dan Perkembangan Islam di Inggris
+82738,sport,hot,0.848,0.03,Maria Vania Jawab Begini Saat Dibilang Idaman Kaum Adam
+77426,news,finance,0.848,0.129,BNN Buka Suara soal Usulan Ganja Jadi Komoditas Ekspor: Menyesatkan!
+9575,finance,oto,0.848,0.137,"Terancam Bangkrut, Perusahaan Rental Mobil Ini 'Sogok' Bos-bos"
+43818,inet,finance,0.847,0.094,Penjual Baru di Tokopedia Melonjak di Tengah Pandemi Corona
+2833,finance,hot,0.847,0.044,Rapper Akon Jadi Pemilik Kota di Senegal
+33228,hot,news,0.846,0.132,"Polisi Sita 16 Gram Ganja, Dwi Sasono Dapat dari Seseorang"
+62613,news,hot,0.846,0.078,Ahok Ungkap Alasan Sebenarnya Ingin Dipanggil BTP
+42370,inet,sport,0.845,0.01,"Nihil Gol dan Assist, Jesse Lingard Diminta Jauhi Medsos"
+23396,health,news,0.844,0.13,UIN-KKI Klaim Kefir Kolostrum Bantu Pemulihan Pasien COVID-19
+72001,news,health,0.844,0.034,"Pemerintah Tambah RS untuk Perawatan Pasien Virus Corona, Totalnya 359"
+89655,travel,hot,0.843,0.004,Mari Kenalan dengan Laba-laba Monster Bernama 'The Rock'
+63557,news,finance,0.843,0.075,"Pasar Tanah Abang Disemprot Disinfektan, Persiapan New Normal?"
+23033,health,news,0.842,0.066,Persatuan Perawat Indonesia Tuntut Permintaan Maaf Dirjen P2P Kemenkes
+9553,finance,inet,0.842,0.12,Karyawan Google Mulai Ngantor Lagi Juli
+81863,oto,news,0.839,0.006,"Alphard Terbakar di Pondok Indah, Apa Penyebabnya?"
+14485,food,health,0.839,0.001,GoFood Tetapkan Standar Kesehatan & Kebersihan Sesuai Panduan BPOM
+81582,oto,news,0.838,0.012,Sore Hari Jakarta Lebih Macet daripada Pagi
+21956,health,news,0.838,0.149,Menkes Lantik Jubir Virus Corona Covid-19 Achmad Yurianto Jadi Dirjen P2P Kemenkes
+17937,food,finance,0.835,0.087,"Krisis Stok Makanan, Harga Tepung Terigu di eBay Jadi 10 Kali Lipat"
+78428,oto,sport,0.835,0.101,"Adu Cepat Marc Marquez Vs Jonathan Rea, Siapa yang Menang?"
+24123,hot,inet,0.834,0.094,Duh! TikTok Diduga Kumpulkan Data Pribadi Anak-anak
+5870,finance,news,0.833,0.143,Mensos Akui Tak Verifikasi Data Penerima Bansos Tunai
+84016,sport,travel,0.832,0.004,"Setelah di Jakarta, Jetski Safari Hadir di Bali"
+83961,sport,hot,0.832,0.075,Evan Dimas: Saya Datang Persija
+84663,travel,finance,0.831,0.008,"Menhub Buka Transportasi ke Daerah, Awas Diakali Orang yang Mau Mudik"
+23437,hot,travel,0.831,0.052,Dongeng Senjakala
+7657,finance,travel,0.83,0.012,KAI Daop 6 Batalkan 122 Perjalanan Kereta Api
+6669,finance,inet,0.83,0.141,Rahasia Kaya Raya dari Game
+59001,news,hot,0.828,0.021,Bikin Kaget! Buka-bukaan Pemasok soal Transaksi Narkoba Lucinta Luna
+84677,travel,finance,0.828,0.017,"Menhub Izinkan Lagi Transportasi Beroperasi ke Luar Daerah, Boleh Mudik?"
+19582,health,inet,0.827,0.128,"5 Teori Konspirasi Terheboh Sepanjang Masa, Bumi Datar hingga Virus Corona"
+20269,health,hot,0.827,0.093,"Medina Zein Jalani 3 Bulan Rehabilitasi Narkoba, Begini Tahapannya"
+41894,inet,sport,0.825,0.036,"Kobe Bryant Meninggal, Ini Helikopter yang Dipakai Saat Kecelakaan"
+45542,news,hot,0.823,0.093,"Sempat Masuk Black List, Kapal Indonesia Kini Masuk Kategori Grey List"
+1605,finance,health,0.822,0.051,4 Langkah Penting Supaya Nggak Tersetrum Saat Banjir
+86908,travel,hot,0.822,0.096,Saat 'Minnie Mouse' Adu Jotos!
+21244,health,news,0.822,0.063,"Kasus COVID-19 di Korea Selatan Capai 1.100, Pengikut Gereja Akan Jalani Tes"
+75912,news,inet,0.822,0.072,Situs-situs Resmi Provinsi soal Virus Corona di Indonesia
+78342,oto,news,0.82,0.045,"Kejahatan Meningkat, tapi Curanmor di Jaktim Turun"
+20944,health,finance,0.82,0.118,"Bantu Tenaga Medis, Sido Muncul Genjot Produksi hingga 30% Saat Corona"
+72459,news,finance,0.82,0.151,"Disindir Menteri Urus Parpol di Hari Kerja, Ini Respons Airlangga"
+40626,inet,news,0.82,0.013,"Pulau Betet di Sumsel Tak Lenyap, Hanya Abrasi di Muara Sungai"
+37797,hot,health,0.819,0.019,"Tak Ada yang Kebal, Anggota Kerajaan pun Tertular Virus Corona"
+2747,finance,news,0.819,0.1,"Listrik Padam Puluhan Jam, Warga Pekayon Terpaksa Ngungsi ke Gereja"
+46205,news,finance,0.819,0.087,"Jokowi Ingatkan Jangan Kufur Nikmat, Apa Maksudnya?"
+424,finance,travel,0.818,0.178,Wishnutama Lapor ke DPR Ada Hotel 'Hantu' Gara-gara Corona
+11185,finance,news,0.818,0.129,Pelindo II Sebut Tak Ada Larangan Kapal Bersandar di Tanjung Priok
+11690,finance,news,0.818,0.009,Before-After Pandemi Corona di Pintu Tol Cikampek Utama
+90824,travel,finance,0.817,0.08,Heboh Ongkos Naik Kereta Difabel di AS Sampai Rp 341 Juta
+40185,inet,finance,0.816,0.025,Driver Ojol Dilarang Bawa Penumpang Selama PSBB Corona
+86785,travel,finance,0.812,0.138,United Airlines Buka Lagi 7 Rute Penerbangan yang Sebelumnya Ditutup
+21256,health,news,0.812,0.017,Banjir Genangi Rumah Sakit di Jakarta
+21088,health,news,0.811,0.006,Mobile JKN Mudahkan Layanan BPJS Kesehatan Tanpa Keluar Rumah
+72869,news,finance,0.811,0.132,"Kabaharkam: Pemda Jangan Jadi Raja Kecil, Sinergi dengan Pusat Lawan Corona"
+43196,inet,health,0.809,0.119,Kabar Baik! Kombinasi 3 Obat Bisa Atasi COVID-19
+80224,oto,news,0.808,0.12,Ajaib! Pria Tunanetra Sembuh Usai Ditabrak Mobil
+7348,finance,news,0.807,0.167,"Diperiksa soal Kasus Jiwasraya, Ini Penjelasan Trimegah Sekuritas"
+40061,inet,oto,0.807,0.118,Begini Usulan Bentuk Sekat Partisi Naik Ojek Online Saat New Normal!
+74731,news,food,0.806,0.081,Tak Ada Bukti Ilmiah Makan Telur Rebus Tengah Malam Bisa Tangkal Corona
+89194,travel,food,0.805,0.176,"Mencicipi Ikon Kuliner Purwakarta, Sate Maranggi"
+275,finance,news,0.804,0.184,Ma'ruf Amin Minta KPR Khusus Marbot Hingga Ojek
+51364,news,travel,0.804,0.186,"Museum di Kawasan Kota Tua Mulai Buka, Pengunjung Dicek Suhu Tubuh"
+12887,finance,travel,0.803,0.076,"Ancaman Virus Corona Bisa 10 Bulan, Ini Antisipasi di Sektor Pariwisata"
+42244,inet,news,0.803,0.028,Agar Silaturahmi dengan Teman Tetap Kompak meski Tak Ada Bukber
+11957,finance,news,0.803,0.111,"Transportasi Jabodetabek Tak Dibatasi, BPTJ Hanya Rekomendasi"
+81934,oto,news,0.803,0.154,Miris Betul Nasib Pesepeda di Indonesia: Jalur Diserobot dan Jadi Korban Tabrak
+32692,hot,news,0.803,0.046,"Pakai Jas Hujan, Aa Gym Turun ke Jalan Sosialisasi Bahaya Corona"
+15119,food,health,0.803,0.17,"Sering Minum Teh Saat Lockdown Bahayakan Kesehatan, Ini Kata Ahli"
+38628,hot,oto,0.802,0.016,Ketika Harley 1.000 cc Jadi Kambing Hitam Perceraian si Biduan
+84439,sport,hot,0.801,0.122,"Mie Instan Bikin Perut Buncit, Maria Vania Tak Suka"
+65739,news,oto,0.801,0.168,"Digugat ke MK, Ini Pentingnya Nyalakan Lampu Motor di Siang Hari"
+23020,health,news,0.8,0.151,"Terus Bertambah, Total 309 Kasus Positif Corona di Indonesia"
+56535,news,hot,0.798,0.082,Maaf Vitalia Sesha Setelah 2 Kali Kena Narkoba
+88156,travel,finance,0.796,0.085,"Bangun Lagi 737 Max, Boeing Yakin Bisa Terbang Bulan Depan"
+87472,travel,food,0.794,0.04,Anjing Siberian Husky Antarkan Makanan untuk Lansia Saat Corona
+69502,news,health,0.794,0.187,RS Jala Ammari Lantamal VI Simulasi Penanganan Pasien Virus Corona
+26196,hot,news,0.793,0.104,Program 'Keluarga Santuy' Trans7 Akan Jadi Teman Menunggu Buka Puasa
+89997,travel,finance,0.792,0.163,Harga Tiket Pesawat di China Turun Drastis hingga Jadi Rp 60.000
+18785,health,news,0.791,0.19,"Sudah 158 Ribu Lebih Spesimen Diperiksa, Total 248.690 ODP dan 30.317 PDP"
+42545,inet,travel,0.79,0.07,Patung-patung Ini Penghormatan untuk Hewan Percobaan Sains
+71605,news,hot,0.79,0.155,Mbak Tutut Klarifikasi Hoax Bu Tien Soeharto Wafat Tertembak Putranya
+49253,news,health,0.79,0.121,Kemenkes Beberkan Lima Negara yang Berisiko Penyebaran Virus Corona
+7532,finance,sport,0.789,0.153,"Tak Hanya Jago Basket, Kobe Bryant Juga Lihai Berbisnis"
+9785,finance,news,0.788,0.127,"Warga Panik Belanja Imbas Corona, Jokowi Ingatkan Puasa"
+33495,hot,news,0.787,0.125,Nasihat Aa Gym untuk yang Jengkel Lihat Banyak Kerumunan Saat PSBB
+21004,health,travel,0.786,0.005,"Potret New Normal di Berbagai Negara, Topi Pelampung hingga Konser Drive Thru"
+68311,news,finance,0.786,0.204,Jokowi Turun Gunung Persiapkan New Normal dari Cek MRT hingga Mal Bekasi
+39240,hot,travel,0.786,0.041,Tembok-tembok Kota di Seluruh Dunia Beri Penghormatan pada George Floyd
+23171,health,food,0.786,0.087,"Diet Vegetarian Vs Vegan, Mana yang Lebih Cocok Untukmu?"
+44754,inet,hot,0.786,0.053,Jerome Polin Beberkan Awal Mula Jadi YouTuber Tenar
+13228,finance,news,0.784,0.203,Pemerintah Tanggung Biaya Perawatan WNA yang Positif Corona di RI
+37241,hot,inet,0.784,0.19,Linimasa Twitter Ramai dengan Pramoedya Ananta Toer
+1424,finance,news,0.783,0.147,Bantuan CT Tambah Kapasitas RSCM untuk Tangani Corona
+51687,news,oto,0.782,0.197,"Viral, Ini Lokasi Pemotor Terabas Kuburan Hindari Macet Jakarta"
+82650,sport,finance,0.781,0.025,Laris! Pre-booking Tiket MotoGP Mandalika 2021 Laku 3.000 Lembar
+203,finance,travel,0.78,0.176,KAI Kembali Operasikan Kereta Jarak Jauh Reguler
+42242,inet,finance,0.78,0.079,"Hooq Tutup Besok, Begini Nasib Pegawainya"
+59081,news,oto,0.78,0.207,"Tak Ada Korban, Ini Penyebab Kecelakaan 5 Kendaraan di Tol Layang Japek"
+81740,oto,hot,0.778,0.172,"Christina Billings, Freestyler Seksi di Atas Roda Dua"
+49184,news,finance,0.778,0.094,Jabodetabek Satu Sistem Demi Corona Bisa Direm
+77717,news,finance,0.777,0.209,Pengungkapan Mega Skandal Saham Gorengan Ditarget 2 Bulan
+7986,finance,news,0.777,0.214,"Khofifah Mau Bikin LRT di Jatim, Menhub Sarankan ART"
+82121,sport,health,0.776,0.037,Wakil Presiden Barca Positif Virus Corona
+22899,health,hot,0.775,0.158,"Viral, Warga Italia Nyanyi Lagu Penyemangat di Tengah Lockdown Corona"
+12335,finance,inet,0.775,0.129,Pembobolan Data Tokopedia dan Bukalapak Bisa Berujung Pemerasan
+41963,inet,hot,0.775,0.009,Ramai-ramai Bahas Habib Bahar dan Tante Ernie
+16185,food,travel,0.775,0.034,Shenzhen Kota Pertama di China yang Larang Konsumsi Anjing dan Kucing
+674,finance,travel,0.774,0.03,Melihat Pembuatan Perkakas Besi di Kampung Dokdak Ciamis
+21901,health,inet,0.774,0.09,Kanker Merenggut Nyawa Pencipta Meme 'Menangis di Genangan Air Mata'
+7408,finance,travel,0.773,0.206,Kunjungan Turis ke RI Terjun 64% Selama Maret 2020
+3612,finance,news,0.772,0.166,"Berkah Ramadhan, Penjualan Peci di Aceh Meningkat"
+9388,finance,news,0.771,0.092,Jurnalis Koran dan Radio Kena Pecat Karena Corona
+74973,news,food,0.77,0.025,"Ada PSBB, Beli Makanan dan Kirim Barang Lebih Mudah Pakai Cara Ini"
+59366,news,hot,0.769,0.224,"Vitalia Sesha Ditangkap karena Narkoba, Polisi: Yang Pesan Cowoknya"
+39158,hot,inet,0.768,0.211,Astronot NASA Dengarkan 2 Lagu Cadas Ini saat Peluncuran SpaceX
+62953,news,health,0.767,0.096,"Mengenal Apa Itu Rapid Test, Biaya, dan Lokasi Tes COVID-19"
+80931,oto,news,0.767,0.088,"Diduga Hasil Cuci Uang, Bugatti Ini Disita"
+80678,oto,health,0.767,0.162,"Perlu Tahu, 15 Protokol Kesehatan Khusus Ojol Supaya Tak Tertular Corona"
+10319,finance,news,0.766,0.232,PUPR-Pemprov DKI Keroyokan Bereskan Banjir Underpass Kemayoran
+4793,finance,hot,0.766,0.035,Raja Judi Asal Makau Stanley Ho Meninggal Dunia di Usia 98 Tahun
+76054,news,finance,0.766,0.023,"Pengobatan Corona Bisa Pakai BPJS Kesehatan, Asal..."
+30607,hot,news,0.765,0.179,Tentara Ini Minta YouTuber FD Haus Tobat Usai Hina TNI
+60284,news,oto,0.765,0.21,BPJS Kesehatan Banjarmasin Tambah Titik Layanan Mobil Keliling
+90176,travel,food,0.764,0.216,Nyam Nyam... Enak Banget Makan Durian Langsung di Kebunnya
+23598,hot,news,0.764,0.013,Mengikuti Jejak Sigmund Freud Mengungkap Pembunuhan
+48244,news,health,0.764,0.084,Penyebab dan Tanda-tanda Virus Corona pada Anak Kecil
+41049,inet,travel,0.763,0.054,Potret Mencengangkan Pesisir Inggris Usai Lockdown
+29684,hot,food,0.762,0.002,"Bikin 'Coronavirus Challenge' di TikTok, Wanita Ini Banjir Cacian"
+18257,food,travel,0.761,0.101,"Sambut Tahun Tikus, Yuk Mengenal Sajian Wajib Saat Imlek"
+44521,inet,news,0.761,0.186,Triasmitra Menang di Kasus Pengrusakan Kabel Fiber Optik Bawah Laut
+3062,finance,news,0.758,0.199,"Pedagang di Pasar Harus Berjarak 1,5 hingga 2 Meter"
+19388,health,news,0.758,0.158,"Hari ke-2 Dibuka, Lebih dari 1.600 Orang Olahraga Pagi di GBK"
+88808,travel,food,0.758,0.124,Gondola di Venesia Beroperasi Lagi Antar... Makanan untuk Lansia
+7537,finance,sport,0.757,0.223,"Mengenang Kobe Bryant, Atlet NBA dengan Bayaran Termahal"
+22436,health,news,0.756,0.226,"Kemenkes Sebut Ada 2 Opsi Evakuasi WNI di Wuhan, Ini Detailnya"
+41222,inet,news,0.756,0.121,Pemerintah Gandeng Halodoc untuk Pemeriksaan Dini Virus Corona
+76425,news,sport,0.755,0.139,DPR Rapat Bareng Mendagri-Menpora Bahas Persiapan PON Papua
+62043,news,finance,0.754,0.144,Ini Upaya Pemerintah Hadang Corona 'Impor' yang Jumlahnya Kian Bertambah
+23812,hot,inet,0.754,0.085,"Terlibat Bullying, Pemilik Brand Lingerie ini Kehilangan Subscriber YouTube"
+48186,news,health,0.754,0.22,"Jokowi Tegaskan Rapid Test untuk Orang Berisiko Tinggi, Termasuk Keluarga Dokter"
+62302,news,finance,0.753,0.201,Benny Tjokro Klaim Hanya Taruh 2 Persen Saham di Jiwasraya
+15433,food,health,0.753,0.041,Pakar Ini Ungkap 4 Rempah Indonesia yang Ampuh Cegah Virus Corona
+81749,oto,news,0.753,0.189,"Sandiaga Bicara soal Formula E Lagi: Kini Mendukung, tapi...."
+44156,inet,food,0.752,0.04,"Buat yang Nggak Sabaran, Pesan Makan di GrabFood Bisa Ambil Sendiri"
+15181,food,hot,0.752,0.244,"Di Rumah Saja, Sophia Latjuba hingga Prilly Latuconsina Masak Enak"
+65746,news,hot,0.752,0.188,"Menyesal Kenal Narkoba, Aulia Farhan Minta Maaf Bikin Ortu Kecewa Berat"
+60312,news,finance,0.751,0.242,Kemhan Perkuat Kerja Sama dengan BNI soal Layanan Perbankan
+67207,news,oto,0.751,0.121,Pemerintah ke Pemudik: Jangan Kembali ke Jakarta Dulu!
+39853,inet,hot,0.751,0.209,Kreatifnya Sang Ayah Buat Doodle Anak
+7171,finance,hot,0.75,0.069,Sang Anak Kenang Detik-detik JB Sumarlin Tutup Usia
+21140,health,finance,0.75,0.151,"Kim Jong Un Kirim Pesan ke China soal Corona, Apa Isinya?"
+19273,health,news,0.749,0.219,"Update Corona Indonesia 25 Maret: 790 Positif, 31 Sembuh, 58 Meninggal"
+5262,finance,travel,0.749,0.17,AirAsia Kembali Beroperasi 19 Juni
+36706,hot,oto,0.747,0.236,"Dikarantina 2 Pekan, Tom Hanks Kembali ke AS dan Nyetir Mobil Sendiri"
+90485,travel,finance,0.747,0.138,PELNI Tak Layani Penumpang Hingga 8 Juni Setelah Mudik Dilarang
+9945,finance,news,0.746,0.132,"Hadapi New Normal, Restoran di Bekasi Terapkan Protokol Kesehatan"
+21029,health,travel,0.746,0.159,2 Penumpang Kapal Pesiar Diamond Princess Meninggal karena Virus Corona
+2810,finance,news,0.745,0.188,Jeritan Warga Bekasi: Tak Kena Banjir Tapi Mati Listrik Puluhan Jam
+70134,news,finance,0.745,0.234,Menteri KKP Ajak Asosiasi Perikanan Manfaatkan Corona sebagai Peluang
+14922,food,health,0.745,0.005,"Anak-anak di India, Taruh Tusuk Gigi di Lift Untuk Cegah Virus Corona"
+15486,food,health,0.744,0.048,Catat! Minum Alkohol Tidak Bisa Melindungi Diri dari Virus Corona
+4626,finance,travel,0.744,0.183,Suasana Terminal Tirtonadi Solo yang Kembali Dibuka
+70849,news,travel,0.744,0.241,"Mabuk Berat Lalu Ngamuk di Minimart Ubud, Turis Diikat Warga"
+10085,finance,news,0.743,0.185,"Kabar Duka, Ketua Ikatan Arsitek Indonesia Ahmad Djuhara Wafat"
+1372,finance,news,0.742,0.243,"Anies Perpanjang PSBB DKI, Distribusi Beras Terhambat?"
+90787,travel,news,0.742,0.152,"Di Provinsi Termuda Indonesia, ke Mana-mana Lewat Sungai"
+46729,news,inet,0.739,0.175,Menkominfo Ingatkan Masalah Aktual Bangsa Bukan Hanya Virus Corona
+4645,finance,travel,0.739,0.229,Penerbangan Domestik Kembali Dibuka
+86528,travel,hot,0.739,0.025,"London Lockdown, Zebra Cross The Beatles Akhirnya Bisa Dicat Ulang"
+66195,news,finance,0.737,0.049,"BPS Jamin Data Sensus Online Bakal Aman, Begini Penjelasannya"
+85819,travel,health,0.737,0.008,Viral! Anjing Lahir Dengan Mata Satu Berjuluk Minions
+30317,hot,oto,0.735,0.031,Celana Dalam Properti Elvis Presley Dijual Rp 541 Juta
+39748,inet,finance,0.735,0.069,China Bangun Pabrik Vaksin Corona Siap Produksi Jutaan Dosis
+90012,travel,finance,0.735,0.24,Bikin Kartu Kredit Bank Mega Bisa Gratis Liburan ke Luar Negeri
+55491,news,travel,0.734,0.152,818 ABK dari Afrika dan Australia Dipulangkan ke Indonesia
+89420,travel,sport,0.734,0.008,"Jika GBK Jadi Lintasan Formula E, Tak Sesulit seperti Asian Games"
+3128,finance,news,0.734,0.254,"Ajak Masyarakat Belanja di Toko Kelontong, Jokowi: Bantu Tetangga Kita"
+9287,finance,travel,0.734,0.213,Maskapai Inggris Berhenti Operasi Dihantam Corona
+7338,finance,news,0.734,0.053,"MRT-KAI Bersatu, Anies: Transportasi Jakarta Akan Jadi Kelas Dunia"
+29843,hot,travel,0.733,0.238,Vanessa Surya Shock Lihat Pesawat Penuh Orang Pulang Kampung
+75991,news,inet,0.733,0.154,"Hadirkan Skema Pendapatan Bantuan COVID-19, Gojek yang Terdepan"
+86218,travel,news,0.733,0.109,"Arab Saudi Hentikan Umrah, Asosiasi Haji-Umrah Imbau Jemaah Tak Refund"
+22384,health,news,0.732,0.159,"RS Darurat Ditutup, Staf Medis di Wuhan Rayakan dengan Lepas Masker"
+68908,news,finance,0.732,0.254,Eks Pejabat Kemenpora Ngaku Punya Utang di Bank Rp 9 Miliar untuk Biaya Kantor
+37223,hot,news,0.732,0.221,Memori dan Ungkapan Sedih Seniman Lihat Graha Bhakti Budaya TIM Dibongkar
+66892,news,health,0.731,0.214,Menkes Tepis Riset Harvard soal Corona Seharusnya Terdeteksi di RI
+20355,health,hot,0.73,0.219,"Punya Tubuh Ramping Ideal, Ternyata Ini Rahasia Diet Jennie Blackpink"
+89453,travel,news,0.729,0.15,"Tak Mau Berdesak-desakan di Kereta, Penumpang Semprotkan Saus"
+41791,inet,finance,0.729,0.03,"Suhu Lautan Cetak Rekor Tertinggi, Dampaknya Bikin Ngeri"
+21318,health,hot,0.729,0.229,"Punya Autoimun, Bagaimana Pengobatan Andrea Dian Setelah Kena Corona?"
+77795,oto,inet,0.729,0.068,"Batasi Penyebaran Corona, Sejumlah Kantor Layanan Samsat Tutup"
+79722,oto,finance,0.728,0.187,"Porsche Jamin Bonus Karyawan Tetap Cair di Tengah Krisis Corona, tapi..."
+20658,health,news,0.726,0.157,Informed Consent dan Alasan RSPI-SS Tak Beri Tahu Pasien Positif Corona
+86241,travel,inet,0.726,0.041,"Terungkap Negara dengan Internet Tercepat, Indonesia Nomor Berapa?"
+82754,sport,hot,0.725,0.041,Hakim Ziyech Jadi Rebutan Duo London
+998,finance,oto,0.724,0.129,"Bertahan di Tengah Corona, Harley Davidson Berhemat Gila-gilaan"
+44194,inet,finance,0.723,0.017,Ramayana Viral Tuai Pujian karena Jual Masker Harga Normal
+72932,news,health,0.722,0.26,Ahli Tegaskan Jenazah Pasien Corona yang Sudah Dikubur Tak Tularkan Virus
+55127,news,health,0.721,0.223,"Hasil Tes Corona di Kasus 1-2 Keluar dalam 4 Hari, Bagaimana yang Lain?"
+75539,news,hot,0.72,0.266,"Vanessa Angel Sebut Eks Lawyer Beri Xanax, Zakir Rasiyidin: Bukan Saya"
+42132,inet,news,0.719,0.187,"Indonesia Punya 2.193 Startup, Jokowi: Belum Cukup"
+86011,travel,finance,0.718,0.134,"Agoda Sudah Tak Tahan Lagi, PHK 1.500 Karyawan"
+5851,finance,news,0.717,0.101,"Viral Mal CBD Ciledug Ramai Pengunjung, Asosiasi Tegur Pengelola"
+70628,news,health,0.717,0.267,5 Perhimpunan Dokter Rekomendasikan Klorokuin untuk Pasien Corona
+31388,hot,oto,0.717,0.0,Polisi Milan Tangkap Pasangan Bercinta di Mobil di Tengah Wabah Corona
+17526,food,hot,0.716,0.156,Cerita Eks Seniman Tato yang Alih Profesi Jadi Baker 'Realistic Cake'
+22910,health,travel,0.716,0.0,"Panik Gegara Penumpang Bersin, Pesawat United Airlines Mendarat Darurat"
+79357,oto,news,0.716,0.127,"Polisi Patroli di Media Sosial, Buru Travel Gelap yang Tawarkan Mudik"
+42083,inet,news,0.716,0.107,Membangun Pertahanan Semesta di Dunia Maya
+41877,inet,finance,0.716,0.062,TaniHub Dapat Kucuran Dana Segar Rp 280 Miliar
+49612,news,finance,0.715,0.282,"Tagihan Listrik Naik, Warga Pekanbaru Datangi Kantor PLN Cabang"
+8486,finance,news,0.715,0.116,Pasien Suspect Corona Meninggal di Cianjur Karyawan Telkom
+8707,finance,hot,0.712,0.063,Chandra Asri Bersinergi dengan BPPT
+81403,oto,finance,0.712,0.252,Remuk! Begini Nasib Ferrari Bos yang Tak Bayar Gaji Karyawan
+73782,news,finance,0.711,0.283,Anies Cek Kesiapan Mal Jelang Dibuka 15 Juni
+68525,news,oto,0.711,0.127,Catat! Ini Aturan Larangan Pemudik Balik ke Jakarta
+89014,travel,news,0.71,0.008,Awas! Jadikan Corona Bahan April Mop Bisa Dibui
+47124,news,finance,0.709,0.255,Bank BRI Ajak Masyarakat Bangkit di Tengah Pandemi COVID-19
+78907,oto,news,0.708,0.234,Delapan Bulan Naik Nmax dari Jambi hingga Mekkah Demi Misi Suci
+38067,hot,inet,0.708,0.226,Layanan Streaming Disney+ Bakal Garap Film Pendek Bertema Idul Fitri
+78872,oto,news,0.707,0.226,"Cegah Pemudik ke Jakarta, Pengecekan SIKM Dilakukan di Semua Cek Poin"
+21560,health,news,0.707,0.049,Dilema Anak Belajar di Rumah Saat Ortu Kembali Masuk Kerja
+70230,news,hot,0.703,0.25,"Sambil Terisak, Syekh Ali Jaber Beri Nasihat Jangan Keras Kepala soal Corona"
+85109,travel,health,0.703,0.15,Kalimat yang Akan Sering Digunakan Saat New Normal Corona
+21748,health,news,0.702,0.068,Heboh Surat Keterangan Sehat COVID-19 Dijual Online
+47563,news,oto,0.702,0.238,Kemenhub: Jangan Paksakan Mudik sampai Akali Naik Mobil Towing-Travel Gelap
+38080,hot,news,0.702,0.279,"Ke Kelab Malam Tanpa Masker, Gyuri eks KARA Jadi Sorotan"
+4038,finance,news,0.701,0.289,"Kritik Anies, Pedagang Keberatan Ganjil Genap di Pasar"
+3225,finance,food,0.701,0.143,"Puasa dan Lebaran dari Rumah, Bisa Nabung Banyak Nih!"
+31186,hot,food,0.701,0.209,"Dilaporkan Penjual Ikan, Ini Tanggapan Eza Gionino"
+1706,finance,inet,0.7,0.026,"5 Unicorn Indonesia, Ini Daftar Lengkapnya"
+3230,finance,news,0.7,0.185,"Kartu Prakerja Gelombang 2 Dibuka, Ini Cara Daftar hingga Kisi Tes Seleksinya"
+4375,finance,news,0.7,0.276,Pemerintah Bisa Jamin Keselamatan Nelayan Natuna?
+9528,finance,news,0.7,0.029,"Cegah Pemudik Balik ke Jakarta, Penyekatan Dilakukan di Tol Cileunyi"
+83941,sport,news,0.7,0.0,SK Naturalisasi Prosper dan Jawato Segera Diteken Jokowi
+44191,inet,hot,0.7,0.003,"Guys, Raditya Dika Bilang Gelisah Itu Penting agar Sukses"
+87918,travel,news,0.699,0.243,Yuk Siap-siap ke Pawai Cap Go Meh di Bogor
+3747,finance,travel,0.698,0.292,"Nggak Bisa Terbang ke China, Maskapai Alihkan Rute Penerbangan"
+87280,travel,inet,0.698,0.076,Cara Astronot Mengatasi Diri Saat 'Terkunci' di Luar Angkasa
+40231,inet,news,0.698,0.023,"Bosan di Rumah Saja, Begini Kelakuan Kocak Warga"
+43901,inet,finance,0.698,0.004,"Proyek Roro Jonggrang, China Bikin Rumah Sakit Corona 2 Hari"
+9130,finance,news,0.697,0.285,Kemenhub Siapkan Rp 159 M untuk PT KAI Kelola 5 Kereta Perintis
+12730,finance,inet,0.697,0.291,"Jack Ma Jadi Orang Terkaya di Asia, Geser Mukesh Ambani"
+55380,news,health,0.696,0.094,"Seratusan Negara Meminati Alat Tes Corona, Korsel Pilih Indonesia"
+60099,news,hot,0.696,0.256,"Beri Dukungan ke Warga Wuhan, Polisi RI Nyanyikan Lagu 'Jiayou Wuhan'"
+50432,news,health,0.695,0.128,Ini Negara-negara yang Putuskan 'Lockdown' Gegara Virus Corona
+53098,news,finance,0.695,0.179,Pandemi Bikin Jokowi Melihat Kekurangan Sektor Kesehatan
+45094,inet,health,0.695,0.219,Keseharian di Wuhan Saat Wabah Virus Corona Melanda
+43529,inet,finance,0.694,0.024,Transaksi Daring Naik 40% Selama Physical Distancing di Bandung
+5011,finance,news,0.693,0.192,Pemerintah Tunda Izin Kedatangan 500 Pekerja China
+31449,hot,travel,0.692,0.285,"Hobi Traveling, Luna Maya Tetap Tenang Hadapi Virus Corona"
+20338,health,food,0.692,0.041,"Konsumsi Kopi Berlebih Bisa Idap Kardiometabolik, Apa Itu?"
+88107,travel,news,0.691,0.104,"Malas Lepas Jaket, Pria Ini Masuk ke Mesin X-Ray"
+49636,news,finance,0.691,0.026,"Sambut New Normal, Yuk Ikut Webinar Living a Good Life with Bakti BCA"
+85414,travel,inet,0.69,0.117,"Paket Umroh di Mata E-commerce Besar, Takkan Mati!"
+89109,travel,sport,0.69,0.039,"Penakluk Ombak dengan Segudang Prestasi, Kartini di Dunia Surfing"
+81175,oto,news,0.69,0.301,"Perhatian-perhatian, Ini Aturan Berkendara di Depok, Bogor, dan Bekasi saat PSBB"
+63592,news,health,0.69,0.234,Begini Manajemen Terbaik Hadapi Corona Menurut Pakar dari Harvard
+22676,health,news,0.69,0.266,Komplikasi Misterius Terkait Corona Juga Muncul Pada Orang Dewasa Muda
+55418,news,finance,0.689,0.009,"Tepat Waktu, Extension RSPP untuk COVID-19 Rampung Dibangun"
+71766,news,finance,0.689,0.157,Pasar Palmerah Jakarta Ramai Orang Belanja Jelang Lebaran
+59430,news,hot,0.688,0.253,Jejak Vitalia Sesha: Pernah Dapat Hadiah Wah dari Fathanah-Terjerat Narkoba
+19211,health,hot,0.688,0.298,"Lina Mantan Istri Sule Kena Serangan Jantung, Hal Ini Bisa Jadi Pemicunya"
+17943,food,health,0.688,0.279,"Cegah Badan Melar, Ini 5 Tips Supaya Tidak Makan Terus di Rumah"
+11520,finance,travel,0.688,0.001,"Kritik Jumlah Turis Borobudur, Anggota DPR: Angkor Wat 10 Kali Lipat"
+79863,oto,sport,0.688,0.244,Merayakan 26 Tahun Valentino Rossi di Balapan Grand Prix
+81089,oto,news,0.686,0.286,Truk Tangki Terobos Kerumunan Massa Demo George Floyd
+87895,travel,health,0.685,0.008,Pasangan Dokter Ini Batal Bulan Madu untuk Tangani Pasien Corona
+38175,hot,news,0.685,0.202,"Ngaku Bukan Pengguna Aktif, Aulia Farhan Pakai Sabu 8 Bulan Terakhir"
+22946,health,news,0.685,0.306,"Menkes Telah Tetapkan PSBB di DKI Jakarta, Apa Saja yang Dibatasi?"
+4258,finance,food,0.685,0.011,"Kelaparan Saat Corona, Warga Venezuela Makan Darah Sapi"
+65949,news,finance,0.685,0.268,Kerja di Rumah Saja Bikin Volume Kendaraan Berkurang di Ibu Kota
+56159,news,inet,0.684,0.292,Mahasiswa Fakultas Kedokteran UI Luncurkan Aplikasi Asesmen Risiko Corona
+8666,finance,news,0.684,0.298,BNI 11 Kali Raih Penghargaan Layanan Remitansi
+56572,news,travel,0.684,0.017,Menyayangi Kucing dalam Pandangan Islam Seperti Apa Ya?
+44977,inet,hot,0.683,0.242,"Banjir Ucapan Selamat Tunangan, Jennifer Gates Senang"
+21948,health,food,0.683,0.138,Wanita Ini Diajak Kencan Usai Berbagi Tisu Toilet saat 'Panic Buying'
+62279,news,finance,0.682,0.025,Kota Milan Jadi Lebih Sepi Digempur Corona
+41303,inet,hot,0.682,0.238,Rahasia Awkarin & Arief Muhammad Tetap Eksis Jadi Content Creator
+14188,food,news,0.682,0.302,Buat Takjil Praktis dengan Promo Indomilk dari e-Catalogue Transmart
+20587,health,news,0.682,0.312,Kasus di Wuhan: 3-10% Pasien Sembuh COVID-19 Bisa Terjangkit Lagi
+79316,oto,sport,0.682,0.045,"Cerita Juan Manuel Fangio, Satu-satunya Juara Dunia F1 yang Jadi Korban Penculikan"
+20681,health,inet,0.681,0.044,Jawaban Atas 'Teori' Iklim Tropis dan Kemampuan Deteksi Virus Corona
+5560,finance,news,0.679,0.191,Peningkatan Kapasitas SDM
+78605,oto,travel,0.678,0.003,"Ada Larangan Mudik, Pesawat-Kereta Api Beroperasi Terbatas"
+8529,finance,news,0.677,0.237,RS Corona di Lapangan Bola Simprug Selesai Dibangun
+46602,news,health,0.676,0.297,"Viral Pasien Corona Olahraga Angkat Galon Saat Isolasi, Begini Ceritanya"
+85167,travel,news,0.675,0.319,"Ini Pulau Kemaro, Lokasinya di Tengah Sungai Musi Palembang"
+66456,news,finance,0.674,0.292,"Penuhi Pangan Saat Corona, Petani di Jateng Manfaatkan Pekarangan"
+4351,finance,news,0.674,0.179,Ketika Jokowi Ingin Berkata Kasar Lantaran Gas Mahal
+18435,food,health,0.673,0.311,"Usai Pandemi Virus Corona, Dokter dan Perawat Akan Dapat Makan Gratis"
+68881,news,health,0.673,0.233,Tiga WNI di Brunei Darussalam Positif Terinfeksi Virus Corona
+13753,finance,news,0.672,0.263,"Wisma Atlet Siap Jadi RS Darurat Corona Mulai Besok, Begini Kondisinya"
+42701,inet,travel,0.671,0.002,"Selebgram 'Ngibulin' Fans, Liburan ke Bali Padahal di IKEA"
+35627,hot,news,0.669,0.3,Ustad Solmed Sampaikan Problem Masyarakat ke Anies Baswedan
+80271,oto,news,0.668,0.326,Nissan GT-R Wakil Jaksa Agung Diduga Melintas Dalam Kecepatan Tinggi
+48559,news,inet,0.668,0.288,Menko PMK Pastikan Indonesia Punya Teknologi Pendeteksi Virus Corona
+87698,travel,finance,0.668,0.01,Penampakan Monas 'Mati Suri' Usai Ditutup karena Corona
+22048,health,finance,0.667,0.182,Kalahkan Corona dengan Temulawak!
+417,finance,news,0.667,0.253,"Nggak Nurut soal Protokol Kesehatan, Perusahaan Bisa Disanksi"
+70855,news,hot,0.667,0.304,Ustaz Somad Beri Penjelasan soal Anggapan 'Virus Corona Tentara Allah'
+78085,oto,travel,0.666,0.156,"Takut Tertular Corona dari Penumpang Asia, Sopir Uber Ngumpet"
+65622,news,finance,0.666,0.33,Kadin DKI Jakarta Dukung Pasar Mitra Tani Besutan Kementan
+23409,hot,sport,0.665,0.316,Dennis Rodman dan Mike Tyson Akui Sulit untuk Jadi Orang Tua
+7270,finance,news,0.664,0.141,Penjelasan Geo Dipa soal Sengketa PLTP Dieng dan Patuha
+6110,finance,inet,0.663,0.309,"Muncul Akun Twitter Luhut, Asli?"
+75529,news,health,0.663,0.133,"Ditunjuk Jadi Lab Pemeriksa COVID-19, FKUI Bisa Periksa 200 Sampel Sehari"
+78794,oto,sport,0.663,0.021,Petronas Yamaha SRT Rekrut Atlet eSport Indonesia Muhammad Mulkana
+86775,travel,inet,0.662,0.083,5 Calon Negara Superpower 2050
+4698,finance,news,0.662,0.305,"Dana Desa Seret, Ini Pesan Keras Tito ke Kecamatan dan Kabupaten"
+11494,finance,news,0.662,0.291,Seputar BLT yang Perlu Diketahui Warga Desa
+82692,sport,oto,0.661,0.318,Karena Yamaha Tak Bisa Menunggu Jawaban Rossi
+8543,finance,news,0.66,0.329,Gubernur Babel Minta RKAB Tambang Timah Direlaksasi
+85853,travel,news,0.66,0.164,"Agar Tak Disita Maskapai, Perhatikan Batas Powerbank!"
+36614,hot,news,0.658,0.286,"Punya 8 Sayatan di Kulit, Ariel Tatum: Aku Pernah Ada di Titik Terendah!"
+21466,health,hot,0.658,0.028,Kisah Selebgram Falla Adinda Jadi Relawan Medis Corona di Wisma Atlet
+84660,travel,news,0.657,0.094,Suka Duka WNI di Mesir Jalani Ramadhan di Tengah Pandemi Corona
+85960,travel,news,0.657,0.21,Istana Kuning yang Tak Kuning
+5058,finance,news,0.657,0.275,Cara Samidin Raup Omzet Rp 50 Juta dari Warung di Gang Kecil Bintaro
+41167,inet,finance,0.656,0.207,China Mulai Bangun Stasiun Luar Angkasa Tahun Depan
+27090,hot,news,0.656,0.322,"Pesta di Kelab Malam saat Pandemi Corona, Gyuri eks KARA Minta Maaf"
+61008,news,finance,0.656,0.335,"BNN: Duit Nasabah Digelapkan Oknum Pegawai, Bukan Bank Mandiri"
+86683,travel,news,0.655,0.057,Pramugari yang Dirumahkan Kini Bantu Tim Medis Rawat Pasien Corona
+84471,sport,oto,0.654,0.309,"Suzuki: MotoGP 2020 Dipadatkan atau Tidak, Hasilnya Takkan Beda Jauh"
+83285,sport,hot,0.654,0.051,Virus Corona Bikin Gloria Emanuelle Widjaja Sadar Hidup Bersih
+4838,finance,news,0.653,0.181,"Jika Larangan Mudik Selesai, Transportasi Akan Tetap Dibatasi?"
+55622,news,finance,0.652,0.291,Awak Kapal Iran yang Dirompak Perompak Somalia Dilarang Turun ke Aceh
+14621,food,health,0.652,0.233,5 Tips Sahur agar Puasa Tak Cepat Lapar
+21590,health,food,0.652,0.322,Tips Sajikan Sop Buah untuk Buka Puasa Agar Tetap Sehat dan Kaya Nutrisi
+23199,health,finance,0.65,0.057,"Serba Kekurangan, Tenaga Medis RI Butuh Bala Bantuan APD!"
+40859,inet,travel,0.65,0.026,Potret Korea Utara Uji Coba Rudal di Tengah Pandemi Corona
+35722,hot,inet,0.649,0.01,"Rumah Artis Dilombakan Netizen Twitter, Ini yang Dapat Skor Tertinggi"
+50360,news,finance,0.649,0.332,"50% Dana BOS Bisa Dipakai Gaji Guru Honorer, Ini Syaratnya"
+50281,news,hot,0.649,0.242,"Hasil Tes Urine, Vanessa Angel Dinyatakan Negatif Psikotropika"
+7584,finance,news,0.647,0.345,Jokowi Restui Gaji Baru Ketua KPAI Capai Rp 26 Juta
+20622,health,news,0.646,0.251,"Tak Dapat Prioritas Perawatan, Ibu 3 Anak Ini Meninggal Diduga Karena Corona"
+42547,inet,finance,0.646,0.007,Petani di Kolombia Jadi YouTuber Dadakan Gegara Corona
+23136,health,news,0.644,0.333,"Viral 3 Jenazah ABK WNI Dilarung ke Laut, Bisakah Mayat Sebar Penyakit?"
+57484,news,travel,0.643,0.306,Malang Harimau Corina: Terkena Jerat Kakinya Terancam Hilang
+18777,health,hot,0.643,0.226,"Tangkal Corona, Pakar Berkaca pada Industri Film Dewasa"
+90014,travel,oto,0.642,0.242,Jalan-jalan ke Eropa Mulai Rp 7 Jutaan
+5438,finance,inet,0.642,0.317,Gojek Buka Suara soal 'Kawin' dengan Grab
+67923,news,health,0.641,0.051,"Resmi Beroperasi, Ini Pasien Pertama RS Hasri Ainun Habibie"
+20147,health,news,0.641,0.16,"Cegah Corona, Peru Terapkan Kebijakan Keluar Rumah Berdasarkan Jenis Kelamin"
+22844,health,news,0.641,0.242,"Tak Ada yang Merawat, Puluhan Pasien Corona Meninggal Sendirian di Rumah"
+44826,inet,health,0.641,0.292,Bos WHO Imbau Main Game Untuk Hiburan Saat Wabah Corona
+45966,news,health,0.64,0.281,Pasien Sembuh Bagi Tips Lawan Virus Corona: Banyak Minum Air Putih dan Jaga Imun Tubuh
+83297,sport,oto,0.64,0.35,Rins: 2020 Bisa Jadi Musimnya Suzuki dan Yamaha
+82764,sport,hot,0.64,0.118,Petenis Muda Indonesia Ini Masuk Nominasi Penghargaan Bergengsi
+45201,inet,food,0.639,0.088,Ayah Mencari Makan ...
+47225,news,finance,0.638,0.316,Paradoks Warga Ramai-ramai 'Geruduk' Mal di Ciledug
+77639,news,oto,0.638,0.199,Eks Direktur Garuda Mengaku Dicopot Usai Tolak Proposal Rolls-Royce
+51164,news,finance,0.638,0.35,Indef: Luhut-Yasonna-Terawan Dapat Sentimen Negatif Tertinggi soal Corona
+1103,finance,news,0.637,0.349,Ada yang Dukung DPR Dapat THR: Itu Hak
+62785,news,travel,0.637,0.232,Bandelnya Bule di Bali Berulah Bikin Private Party di Kala Pandemi
+14022,finance,food,0.637,0.331,Catat! Ini Aturan Buka Kafe hingga Restoran di Masa New Normal
+44454,inet,news,0.637,0.012,Pesan Aamir Khan untuk Korban Virus Corona: Hatiku Terluka
+50646,news,finance,0.636,0.318,"Sosok Yenny Wahid, Putri Gus Dur yang Jadi Komisaris Garuda"
+88408,travel,health,0.636,0.265,"Takut Kena Virus Corona, Penumpang Pakai Plastik di Sekujur Tubuh"
+32917,hot,news,0.636,0.342,"Diduga Langgar Aturan Isolasi Diri, Kahi Eks After School Dilaporkan ke Polisi"
+43856,inet,finance,0.635,0.165,Manjakan Pelanggan dengan Akses Maksimal
+36179,hot,travel,0.635,0.116,Upaya Mempertahankan Kisah Cinta di Masa Bencana
+11113,finance,news,0.635,0.345,Sah! Wamenkeu Dilantik Jadi Anggota Dewan Komisioner OJK
+53706,news,finance,0.634,0.225,"Komunikasi dengan Kemhan China, Prabowo Kirim Daftar Kebutuhan Alat Kesehatan"
+16325,food,oto,0.634,0.133,"Hindari Virus Corona, Pengantin Ini Gelar Pesta Drive-Thru"
+42390,inet,travel,0.634,0.183,"Misterius, Warna Danau Ini Berubah Jadi Pink"
+79724,oto,health,0.633,0.132,Kain Bekas Airbag Dibikin APD untuk Petugas Medis
+80620,oto,health,0.633,0.253,"Mumpung Stay at Home, Ini 10 Cara Sederhana Bersihkan Helm"
+79585,oto,news,0.632,0.363,3 Mobil Terlibat Kecelakaan Beruntun di Antasari
+14479,food,health,0.632,0.076,"'Treat Diet' Janjikan Berat Badan Turun Tanpa Tersiksa, Bagaimana Caranya?"
+86458,travel,hot,0.632,0.343,"Nickerie, Suriname & Rasa Kangen Didi Kempot yang Amat Dalam"
+86758,travel,food,0.632,0.033,"Disangka Mati Berdarah-darah, Ternyata Anjing Ini Kekenyangan Buah Naga"
+10253,finance,news,0.631,0.127,Pemerintah Dapat Bantuan Alat Proteksi Virus Corona Rp 5 Miliar
+81035,oto,finance,0.631,0.062,Akali Ganjil Genap Aman Selama Tak Langgar Batas Kecepatan
+84217,sport,hot,0.63,0.185,Masa-masa Jenuh Lifter Windy Cantika Aisah
+15917,food,health,0.63,0.325,Di Sini Bisa Minum Boba Sehat dengan Beragam Rempah
+85733,travel,finance,0.629,0.307,"Bos Garuda Nggak Setuju Pramugari Pakai APD, Ini RS Apa Pesawat?"
+72137,news,health,0.629,0.346,Asal Penularan Pasien Corona Kasus 27 Masih Misterius
+20651,health,news,0.628,0.167,Ragam Cara Pencegahan Corona di Stasiun Pasar Senen
+80334,oto,finance,0.627,0.369,"Ekspor Mobil Naik 25%, Impor Berkurang 12%, Oke Ya?"
+4448,finance,news,0.627,0.315,Ini Dia Tim Pengungkap 'Misteri' Banjir Jabodetabek
+6873,finance,oto,0.627,0.145,"Beli BBM Lewat Aplikasi Dapat Cashback 30%, Ini Ketentuannya"
+2679,finance,news,0.627,0.204,CitraGarden Puri Raup Rp 55 M dalam Sehari Lewat Penjualan Online
+5305,finance,news,0.627,0.362,"New Normal, Taruna di Kemenhub Mulai Masuk Bertahap"
+26963,hot,health,0.626,0.133,Pengakuan Seleb Indonesia yang Terjangkit Virus Corona
+19216,health,news,0.626,0.171,"Anies Sebut Anak-anak Senang Main Banjir, Ini Faktanya"
+22169,health,news,0.625,0.208,Curhat Dirut RSPI SS: Dokter Juga Takut Corona
+44677,inet,health,0.625,0.16,Kenapa Sangat Susah untuk Tidak Menyentuh Wajah?
+90741,travel,news,0.625,0.154,"Imbas Penerbangan Disetop, WN China di Bali Bisa Perpanjang Masa Tinggal"
+86230,travel,finance,0.624,0.315,"Arab Saudi Setop Umrah, dalam 2 Minggu Biro Travel Rugi Rp 1 Triliun"
+55982,news,travel,0.623,0.19,Banyuwangi Berdamai dengan Pandemi & Antisipasi Era Normal Baru
+81412,oto,news,0.623,0.303,"Gagal Mudik, 35.945 Kendaraan Diminta Putar Balik"
+49697,news,finance,0.623,0.135,"Perintah Jokowi Lacak Corona Betul-betul, Jangan Lagi Pakai Cara Jadul"
+696,finance,inet,0.623,0.299,"Alat Tes Corona Beredar di Toko Online, Ini Kata Shopee"
+21986,health,news,0.62,0.19,Viral Media Asing Soroti 400 Ribu Kehamilan di Indonesia Selama WFH
+68523,news,finance,0.619,0.33,BPPT Olah Limbah PLTU Jadi Garam Industri dan Minuman Isotonik
+86108,travel,inet,0.619,0.32,Virtual Tourism Raja Ampat Terkendala Koneksi Internet
+89711,travel,news,0.618,0.276,Suka Duka WNI Jalankan Ramadhan di Australia Saat Pandemi Corona
+6387,finance,oto,0.618,0.043,Ketentuan Batas 50% Penumpang Angkutan Umum dan Pribadi Dihapus
+48683,news,oto,0.618,0.352,"Kisah Mencekam Karyawati di Mobil Taksi, Selamat Berkat Tombol Emergency"
+62,finance,oto,0.618,0.352,"Kendaraan Serba Listrik di Ibu Kota Baru, Seperti Apa Konsepnya?"
+18203,food,finance,0.617,0.097,"Daftar 5 Chef Terkaya di Dunia, Nomor 1 Hartanya Rp 6 Triliun!"
+61468,news,health,0.617,0.179,Ganasnya COVID Bikin RI Tak Lagi Minta Pakai Masker Hanya untuk Si Sakit
+59645,news,finance,0.616,0.374,"Selain Investasi Natuna, RI-Jepang Juga Akan Kerja Sama soal Coast Guard"
+18529,health,finance,0.616,0.275,Awas! Ada Penyakit Pernafasan Lain yang Mengintai Masyarakat
+86119,travel,finance,0.616,0.382,Pulihkan UMKM Pariwisata Luhut Pilih Datangkan Lebih Banyak Turis 'Berada'
+73104,news,oto,0.615,0.354,"Lewat Jalur Tikus, Ini Modus Travel Gelap Angkut Pemudik Balik ke Depok"
+79418,oto,news,0.615,0.306,"Banjir Jakarta: Truk Ekspedisi Terendam Hingga Berhenti Operasi, Rugi Miliaran"
+72461,news,hot,0.615,0.15,Pengakuan Artis Aima Diaz 'Bayar' BMW Milik Wawan Cuma Rp 5 Juta
+17440,food,travel,0.612,0.319,Asyik! Di Blitar Juga Bisa Nikmati Seafood ala Louisiana
+25780,hot,travel,0.611,0.342,"Tinggal di Singapura, Ini Sosok Pramugari Calon Menantu Mbak Tutut"
+46689,news,finance,0.61,0.384,"Di Tengah COVID-19, KKP Minta Pelaku Usaha Perikanan Tidak PHK ABK"
+88609,travel,news,0.61,0.105,"Kecam Rasisme, Pilot Gambar Kepalan Tangan di Langit"
+4229,finance,news,0.61,0.366,Pemerintah Akui Penyaluran Bansos Kurang Tepat Sasaran
+13664,finance,travel,0.609,0.226,"Cegah Corona, Pesawat Garuda Disemprot Cairan Khusus"
+42127,inet,hot,0.609,0.117,'Orang Indonesia Sudah Terlalu Lama Hidup dengan Barang Ilegal'
+19849,health,news,0.609,0.326,Kiat-kiat agar Puasa Tetap Lancar bagi Penderita Maag
+80677,oto,sport,0.608,0.349,Gaji Pebalap F1 Turut Dipangkas karena Corona
+54536,news,food,0.607,0.355,"Bocah di Makassar Sarapan Nasi Kuning Dapat Telur Isi Telur, Kok Bisa?"
+90851,travel,finance,0.607,0.012,"Mengenal Tanaman Atsiri, Bahan Antivirus Corona Buatan RI"
+43492,inet,travel,0.607,0.3,Penampakan Bintang Mati yang Cantik Sekaligus Suram
+65080,news,oto,0.606,0.386,"Penyekatan Saat Larangan Mudik, Kendaraan Non-logistik Harus Balik Kanan"
+12539,finance,inet,0.605,0.053,Bukan CCTV Biasa! Pakai Ini Bisa Usir Pencuri Masuk Rumah
+66490,news,oto,0.604,0.335,"Jaga Kesehatan di Mobil, Driver GrabCar Rutin Semprotkan Disinfektan"
+18634,health,inet,0.604,0.315,"Hoax Virus Corona Merajalela, Kenapa Orang Mudah Percaya Berita Bohong?"
+86495,travel,food,0.601,0.229,"Setelah Review Maskapai, Vlogger Ini Dapat Ancaman Pembunuhan"
+82644,sport,health,0.6,0.296,"Tempat Asal Virus Corona, Wuhan Juga Lahirkan Ratu Tenis Asia Li Na"
+20230,health,news,0.6,0.386,Saran Psikolog Agar Tak Bingung Sikapi Kasus ABG Bunuh Bocah 5 Tahun
+76993,news,finance,0.6,0.393,"Jaksa Agung: OJK Sudah Dipanggil soal Jiwasraya, Kami Tak Mau Vulgar"
+83328,sport,news,0.6,0.342,"Badminton Liga Mahasiswa Digelar, 14 Universitas di Jateng-DIY Bertarung"
+71664,news,health,0.599,0.151,"Beredar Supermarket Disebut Pura-pura Mati Lampu Padahal Buka, Ini Faktanya"
+62482,news,travel,0.599,0.385,Pemandangan Saat Bundaran Patung Kuda Dekat Monas Kebanjiran
+84767,travel,hot,0.599,0.156,Viral Muazin Kuwait Hampir Menangis Saat Azan Salat Jumat
+87352,travel,finance,0.598,0.341,"Mau Ngeteh Bareng Geisha? Tak Perlu ke Jepang, Bisa Secara Online"
+64677,news,health,0.598,0.371,"Update Corona di Indonesia 16 April: Jumlah PDP 11.873, ODP 169.446"
+61350,news,finance,0.597,0.257,Dewas TVRI: Liga Inggris Bisa Picu Gagal Bayar Seperti Jiwasraya
+3528,finance,travel,0.597,0.166,Petani Jepang Memasuki Musim Tanam
+86899,travel,finance,0.597,0.385,Maskapai Ramai-ramai Tutup Penerbangan dari dan ke China
+46482,news,health,0.596,0.31,Bantu Para Lansia di 8 Wilayah Ini dengan Cara Mudah
+52031,news,health,0.596,0.355,"Unsyiah Aceh Punya Alat Tes Virus Corona, Bisa Uji 96 Sampel dalam Sejam"
+24,finance,news,0.596,0.39,BPK Sindir Keras Dewas TVRI: Pejabat Non Eselon Rasa Menteri!
+65785,news,hot,0.596,0.381,"Pengakuan Artis Aulia Farhan, Kenal Narkoba karena Salah Pergaulan"
+56055,news,travel,0.594,0.377,Petugas: Pengunjung Rayakan Imlek di Klenteng Ancol Turun 10 Persen
+89674,travel,news,0.594,0.321,Melacak Jejak Rasulullah SAW di Tanah Para Waliullah
+13146,finance,news,0.594,0.086,"Antisipasi Corona, Kapal Laut dari China Wajib Masuk Zona Karantina"
+90473,travel,finance,0.594,0.114,Geliat Suatu Pagi di Phnom Penh
+81219,oto,sport,0.593,0.251,"Dibayangi Isu Corona, Malaysia Malah Tawarkan Gelar 2 Balapan MotoGP Musim Ini"
+43953,inet,health,0.593,0.349,"Ilmuwan Prediksi Vaksin Corona Siap di Bulan September, Asalkan..."
+19032,health,news,0.591,0.008,"Dubai Bolehkan Warga Bukber, Syaratnya Maksimal 5 Orang"
+34459,hot,news,0.591,0.362,Duka Anies Baswedan dan Ridwan Kamil untuk Didi Kempot
+20266,health,news,0.591,0.259,"Hari Ketiga Pasca Banjir, Kemenkes Terjunkan 11.000 Tenaga Kesehatan"
+23401,health,news,0.591,0.034,Pemilik Payudara Terbesar Berdasarkan Ukuran Cup Rata-rata Ada di Negara Ini
+42331,inet,news,0.59,0.119,Yuk Ikutan Challenge Video Bersihkan Tangan Cegah Corona
+8138,finance,news,0.59,0.28,Hasil Tembakau Tak Maksimal Akibat Cuaca Buruk
+77781,oto,inet,0.589,0.025,Meme Social Distancing: Belajarlah dari MotoGP dan Jack Miller
+41335,inet,oto,0.589,0.195,"Kamera Depan vs Kamera Belakang, Pilih Mana?"
+85461,travel,food,0.589,0.392,Kulineran Sambil Nongkrong Cantik di Hey Beach Kafe Jakarta
+79351,oto,sport,0.589,0.251,Valentino Rossi Mau Punya Anak? Begini Curhatnya
+279,finance,news,0.589,0.367,"Buka Pameran Properti, Ma'ruf Amin: Jangan Lupa Bayar Zakat"
+2310,finance,news,0.589,0.344,Menpan-RB Kupas Habis Seleksi CPNS di DPR
+86883,travel,news,0.589,0.042,"Niat Ingin Tenar, Penumpang Ini Pura-pura Terjangkit Corona"
+84554,travel,food,0.588,0.268,Milenial Mau ke Australia? Simak Info Belanja dan Kuliner Uniknya
+30507,hot,news,0.588,0.318,Ayu Ting Ting Sumbang Sembako dan 300 Nasi Box untuk Korban Banjir Depok
+24993,hot,news,0.588,0.245,"Corona Makin Mewabah, Rain-Kim Tae Hee Beri Diskon untuk Penyewa Gedung"
+89108,travel,news,0.588,0.029,Jokowi Larang Semua Warga Mudik Tahun Ini
+49443,news,finance,0.587,0.235,Begini Bahayanya Orba yang Disebut-sebut Bisa Terulang dengan Omnibus Law
+7220,finance,news,0.587,0.37,"Kebijakan 1 Peta Hampir Beres, Jokowi Tak Mau Ada Tumpang Tindih Lahan"
+63403,news,inet,0.587,0.377,"Diminta Hapus Aplikasi Injil Bahasa Minang, Ini Respons Menkominfo"
+160,finance,travel,0.586,0.321,Tata Cara Naik Kapal Laut Saat New Normal
+38846,hot,travel,0.585,0.236,"Kangen Bandung, Artis-artis Sunda Tegas Larang Mudik: Jangan Egois!"
+11587,finance,news,0.585,0.413,"Ditolak Kemenhub, Gapasdap Mau 'Ngadu' ke Jokowi"
+60171,news,oto,0.584,0.376,Formula E Batal Ngegas di Kawasan Monas
+78634,oto,inet,0.584,0.084,Orang Indonesia Sudah Lebih Suka Car Sharing
+29445,hot,news,0.584,0.406,Polisi Periksa Intensif Vitalia Sesha Terkait Narkoba
+11424,finance,inet,0.583,0.409,"Gegara Corona, Toko Ritel Pakai WhatsApp Buat Jualan"
+14242,food,news,0.583,0.303,2 Anak Muda Ini Tolak Uang di Saat Mereka Sumbang Makanan Korban Corona
+41971,inet,health,0.583,0.003,Kandidat Vaksin Ini Tunjukkan Potensi Besar Sikat Corona
+43480,inet,news,0.582,0.226,"Viral Pria Ngaku Penjelajah Waktu, Prediksi Kapan Corona Berakhir"
+82490,sport,hot,0.582,0.382,Petenis Aldila hingga Priska Nugroho Ikutan Pass The Brush Challenge
+61996,news,health,0.582,0.191,"KRL Disebut Riskan Terkontaminasi Virus Corona, Ini Langkah PT KAI"
+2894,finance,inet,0.582,0.264,LinkAja Targetkan Digitalisasi 445 Pasar Tradisional di 2020
+74,finance,news,0.582,0.39,"Tak Hadiri Rapat DPR, Anies-RK Dinilai Tak Serius Bereskan Banjir"
+83780,sport,hot,0.581,0.117,Del Piero Menderita Batu Ginjal?
+34355,hot,news,0.581,0.402,Perkembangan Kasus Betrand Peto Dihina Bak Hewan di Polda Metro Jaya
+43644,inet,hot,0.58,0.298,Cerita di Balik Teori Konspirasi 'Lizard People'
+2053,finance,news,0.58,0.262,"Ratusan Rekening Efek Diblokir Kejagung, Waspada Efek Berantai"
+40217,inet,finance,0.579,0.002,Begini Cara Abang Ojol Asal Bandung Tetap Kerja di Tengah Corona
+44497,inet,travel,0.579,0.206,Ragam Kreatifitas Warga Dunia Saat Karantina
+15773,food,hot,0.578,0.415,Tangis Nikita Mirzani Pecah Saat Bagikan Makanan Sahur untuk Gelandangan
+42330,inet,oto,0.577,0.067,"Lakukan Lockdown Corona, Udara di Italia Bersih dari Polusi"
+74741,news,food,0.575,0.381,"Viral Makan Telur Rebus Tengah Malam Bisa Cegah Corona, Ini Kata Gugus Tugas"
+24465,hot,news,0.575,0.419,"Tio Pakusadewo Ditangkap karena Narkoba, Keluarga Cari Kebenaran ke Polda"
+2702,finance,news,0.575,0.418,"Biaya Melaut Naik, KKP Fasilitasi Permodalan Nelayan Subang"
+56822,news,inet,0.575,0.132,Awas! Jerat Para Fakboi di Aplikasi Kencan
+86232,travel,news,0.574,0.168,Agen Travel: Ada Jemaah Tertahan Proses Screening di Arab Saudi
+40845,inet,health,0.573,0.368,5 Tips Terhindar dari Hoax COVID-19
+80160,oto,news,0.571,0.087,"Indikator ABS Kedap-kedip, Jangan Panik!"
+83076,sport,health,0.571,0.108,#NewNormalNewSpirit dari Para Pelaku Olahraga
+18596,health,travel,0.571,0.128,Begini Cara Warga California Melepas Penat di Era New Normal
+2013,finance,news,0.569,0.193,Cluster Terdepan di CitraGarden Puri Mulai Dipasarkan
+57902,news,travel,0.568,0.382,"Diobservasi karena Demam Usai Terbang dari China, Pramugari Negatif Korona"
+85943,travel,finance,0.568,0.392,'Pilot' Baru AirAsia Pengganti Tony Fernandes
+7696,finance,news,0.567,0.427,Pemerintah Siapkan Pelaksanaan Putusan MA  soal Iuran BPJS Kesehatan
+40221,inet,news,0.566,0.006,Inggris Siapkan Alat Tes COVID-19 Mandiri di Rumah
+80370,oto,finance,0.565,0.421,"Pabrik Tutup dan Penjualan Terjun Bebas, VW 'Bakar Uang' Rp 39,3 T Setiap Minggu"
+33303,hot,news,0.563,0.434,Abash Ungkap Detik-detik Polisi Gerebek Apartemen Lucinta Luna
+19711,health,news,0.562,0.13,Ciri Corona dari Hari ke Hari
+78437,oto,finance,0.562,0.432,"Yamaha Tutup Pabrik Sementara, Gaji dan THR Karyawan Aman?"
+87140,travel,news,0.561,0.188,Ini Puncak Waringin yang Dibanggakan Jokowi
+72012,news,health,0.561,0.188,"Kerja Keras Tangani Pasien Corona, Dokter Handoko Gunawan Jatuh Sakit"
+79813,oto,finance,0.56,0.284,"Mulai Kerja di Kantor Besok, Ini Tips Persiapan Berkendara"
+21658,health,news,0.559,0.429,"55 RW di Jakarta Terendam, Waspadai 5 Ancaman Penyakit Saat Banjir"
+50769,news,travel,0.558,0.045,"Penumpang Kecewa, Proses Refund Tiket Kereta Secara Online Tak Efektif"
+88802,travel,health,0.558,0.423,WHO Sebut Paspor Bebas Corona Ide yang Buruk
+42097,inet,health,0.558,0.415,4 Penyakit Manusia yang Juga Dialami Dinosaurus
+46974,news,health,0.556,0.412,Petaka Dansa 'Pembawa' Kasus Virus Corona Pertama di Indonesia
+17157,food,travel,0.556,0.352,"Jadi Gerbang Para Arwah, Restoran Italia Ini Dipenuhi Hantu"
+87127,travel,news,0.556,0.029,Indonesia Tak Terbitkan Bebas Visa dan Visa on Arrival untuk Redam Corona
+32597,hot,news,0.555,0.416,Melanie Subono Kritik Keras Tes Corona Anggota DPR: Rakyat Harus Didulukan!
+74206,news,inet,0.555,0.364,Hadits Tentang Kebersihan dan Aplikasinya dalam Kehidupan
+64951,news,finance,0.555,0.319,"Daftar Pemenang Pembangunan Daerah Jabar 2020, Siapa Saja?"
+90220,travel,health,0.554,0.149,"Museum Kesehatan, RS Darurat COVID-19 yang Sarat Kisah Mistis"
+55136,news,finance,0.554,0.426,"Datangi Pasar Pramuka, Anies Harap Operasi Pasar Bisa Turunkan Harga Masker"
+57174,news,travel,0.554,0.179,BBWS Ciliwung-Cisadane Catat 15 Situ Hilang di Jabodetabek
+50441,news,travel,0.554,0.445,"Negatif Corona, 25 Turis Asing Liburan ke Pulau Banyak Aceh Dites Kesehatan"
+56365,news,health,0.554,0.412,IDI Kembali Umumkan Dua Dokter Positif Corona yang Meninggal Dunia
+85933,travel,inet,0.553,0.384,Keindahan Musim Semi yang Dirundung Corona
+85632,travel,finance,0.553,0.308,Pura Besakih: Sejarah hingga Harga Tiket Masuknya
+22909,health,news,0.553,0.427,"Guru Besar UI Sarankan Ungkap Daerah Persebaran Corona, Ini Alasannya"
+84752,travel,news,0.553,0.432,"Keajaiban Tana Toraja, Makam Vertikal di Atas Tebing"
+14264,food,hot,0.552,0.395,Mantan Tentara Ini Tak Pernah Menyesal Jadi 'Tukang Bakso'
+64015,news,finance,0.552,0.419,Banjir Masuk ke Ruas Tol Depan Kampus Trisakti
+63947,news,finance,0.552,0.091,"Terkepung Banjir, Ini Daftar SPBU yang Tidak Beroperasi Sementara"
+45449,news,travel,0.552,0.25,"Wabah COVID-19, Ini Pesan Kebaikan Coca-Cola untuk Umat Manusia"
+9063,finance,news,0.551,0.407,"Atasi Penyebaran Corona, UMKM Binaan BNI Turut Produksi APD"
+9706,finance,travel,0.551,0.413,Sikat! Tiket Pesawat Diskon 50% Mulai Hari Ini
+80017,oto,sport,0.551,0.368,"Lucia Rivera Romero, Pacar Marc Marquez yang Super Hot"
+78133,oto,travel,0.551,0.022,"Kota di Spanyol Ini Catatkan Nol Kasus Corona, Kuncinya: Blokade Jalan"
+81243,oto,news,0.551,0.371,Ketentuan Kapasitas Penumpang Kendaraan pada PSBB Transisi
+21239,health,news,0.55,0.345,"Kantongi Daftar Jemaah Gereja, Korsel Siap Lakukan Tes Virus Corona"
+64153,news,health,0.55,0.341,Pasien Corona Ini Nyesal Bohong ke Medis tapi Akhirnya Jadi 'Kepala Keamanan'
+43246,inet,food,0.55,0.416,Belajar Jadi Chef Lewat TikTok? Bisa Kok...
+21534,health,hot,0.549,0.437,"Beberkan Rahasia, Penyanyi Kelly Clarkson Selalu Bercinta Sebelum Tidur"
+6672,finance,oto,0.548,0.375,"#DiRumahAja, Beli LPG, BBM & Pelumas Bisa Diantar"
+5101,finance,travel,0.548,0.434,"Terbang Lagi, Ini Rute dan Jadwal Penerbangan Garuda"
+498,finance,news,0.548,0.417,Menaker Ingatkan Kesiapan dan Pencegahan Corona di Tempat Kerja
+84824,travel,oto,0.548,0.132,Api Hanguskan 3.500 Mobil di Bandara Florida
+23327,health,hot,0.548,0.016,Alasan Kenapa Kita Bisa Merasa Pusing dan Mual Usai Gempa
+41098,inet,finance,0.548,0.092,"Gmail Diretas, Dompet Digital Suci Nyaris Dibobol"
+18720,health,news,0.547,0.442,"Jokowi Tetapkan Kedaruratan Kesehatan Masyarakat, Efektifkah Atasi Wabah Corona?"
+90372,travel,hot,0.547,0.03,Kartu Merah Akal Bulus Neymar untuk Mudik dan Nonton Rio Carnival?
+11265,finance,news,0.547,0.284,Karyawan KA Bandara Medan Buat Masker dan Dibagikan Gratis
+53309,news,finance,0.547,0.449,"Tagihan Listrik Naik, Gubernur Riau: PLN Hitung Pemakaian Rata-rata"
+37157,hot,news,0.546,0.445,Jaksa Kembali Minta Surat Penangkapan Seungri Eks 'BIGBANG'
+53767,news,inet,0.546,0.237,150 Ribu Test Kit Corona Tiba dari China
+89463,travel,news,0.546,0.01,Ketika Bucin Harus Terpisah karena Lockdown: Kencan di Batas Wilayah
+20081,health,news,0.546,0.449,"Umumkan Kasus Positif Virus Corona, Kemenkes Klaim Sudah Beri Tahu Pasien"
+37336,hot,oto,0.545,0.452,"Indonesia Bakal Punya Drive-In Konser, Nonton dari Mobil"
+11894,finance,travel,0.544,0.451,Daftar Maskapai yang Setop Penerbangan
+60419,news,finance,0.544,0.278,Polresta Barelang Ungkap Judi Online Omzet Rp 1 Miliar
+90154,travel,news,0.544,0.451,"Bukan di Bali, Ini Ayunan di Bogor"
+10088,finance,news,0.544,0.371,"Tak Cuma Uang, Orang Kaya Juga Perlu Sumbang APD ke Tenaga Medis"
+68890,news,finance,0.544,0.398,"Lawan Virus Corona, Menteri BUMN Ajak Masyarakat Gotong Royong"
+19801,health,news,0.543,0.0,Berinteraksi dengan Disabiltas di Acara Marketibility
+351,finance,news,0.543,0.072,"Waspada Corona, Warga Diminta Pakai Masker Naik Transportasi Umum"
+89801,travel,news,0.542,0.351,"Kisah Pilot-Pramugari Alih Profesi: Antar Barang, Kerja di Supermarket"
+11169,finance,news,0.542,0.349,BPH Migas Dukung BUMD di Palembang Kembangkan Jaringan Gas
+19626,health,news,0.542,0.286,Ini yang Harus Dilakukan Jika Lihat Orang Tak Patuh Aturan 'Cegah Corona'
+21237,health,food,0.542,0.431,Ternyata Makan Es Krim Punya Manfaat Tersembunyi Lho!
+86551,travel,food,0.541,0.37,Yang Enak-enak di Tanjung Selor
+40646,inet,travel,0.541,0.313,Fenomena Burung-burung Berjatuhan dari Langit Australia
+51348,news,finance,0.54,0.455,Survei Indikator: 81% Responden Nilai Kondisi Ekonomi RI Saat Ini Buruk
+23107,health,travel,0.54,0.182,"Physical Distancing ala Singapura, Berdekatan Kena Denda Rp 113 Juta"
+19082,health,news,0.539,0.379,Bocah 3 Tahun Asal Buton Selatan Mengidap Gizi Buruk
+89444,travel,news,0.538,0.306,"Gara-gara Corona, Taiwan Larang Kapal Pesiar Sandar di Pelabuhan"
+59981,news,oto,0.538,0.461,Satu Mobil Ringsek Ditabrak Truk di Jakarta Barat
+86582,travel,finance,0.538,0.005,Cuti Bersama Lebaran Digeser ke Akhir Tahun
+87360,travel,food,0.538,0.363,"Ini Mie Lethek dari Jogja, Ada yang Kangen?"
+64044,news,inet,0.538,0.405,"Hari Pertama Tahun Baru 2020, Banjir Jadi Trending Topic di Medsos"
+62920,news,health,0.538,0.047,Apakah New Normal adalah Kenormalan Baru? Ini Kata Pakar Bahasa
+79861,oto,finance,0.538,0.453,Daftar Perusahaan Leasing yang Beri Keringanan Kredit Kendaraan
+40855,inet,news,0.538,0.073,"Bosan Belajar di Rumah, Ini Obat Mujarabnya"
+80477,oto,finance,0.536,0.006,"Ruas Tol Ini 'Bisa Nyanyi', Pasang Telinga Kalau Lewat Sini"
+3166,finance,news,0.536,0.312,Teten: Koperasi Akan Berurusan dengan Kapitalisme
+11877,finance,news,0.536,0.213,Bantuan APD untuk Masa Pandemi
+56453,news,hot,0.535,0.429,"Konsumsi Riklona karena Depresi, Lucinta Luna: Aku Bukan Pemakai Narkoba"
+42765,inet,finance,0.535,0.245,Melihat Persiapan AS Kirim Astronaut yang Harus Tertunda
+20370,health,news,0.535,0.458,"Rekor Penambahan Kasus Positif Jadi 484, Pasien Sembuh Tembus 2 Ribu"
+21352,health,inet,0.533,0.164,Virus Corona Terdeteksi 'Hadir' di Seluruh Benua kecuali Antartika
+43393,inet,health,0.533,0.07,Kenali Ciri Penipu Online yang Manfaatkan Situasi Pandemi Corona!
+44028,inet,health,0.532,0.371,"Miris, Foto Ini Jadi Bahan Hoax Korban Meninggal Virus Corona"
+17340,food,oto,0.531,0.353,"Uangnya Kurang, Penumpang Ini Bayar Ojol Pakai Mie Instan"
+739,finance,travel,0.531,0.062,Perhatian Warga Aceh! Maskapai Ini Batalkan Rute KL & Penang
+13356,finance,travel,0.53,0.296,Wow! Pemilik Burj Al Arab Mau Bangun Hotel di Raja Ampat dan Wakatobi
+60770,news,inet,0.53,0.437,"Netizen Kampanye Kreatif Cegah Corona, Pemerintah: Viralkan!"
+9750,finance,news,0.529,0.456,Polisi Pantau Penjualan Masker di Pasar Pramuka
+74918,news,hot,0.529,0.376,"Tes Corona Jerry Hermawan Lo Viral, Kepekaan Sosial Disoal"
+90994,travel,news,0.528,0.036,Tak Semua Asuransi Perjalanan Bisa Diklaim di Kasus Virus Corona
+86338,travel,sport,0.527,0.016,"Imbas Corona, Katedral Duomo Milan dan Colloseum Roma Sepi Banget"
+61808,news,finance,0.527,0.439,"Jokowi Tak Mau Ide Antibanjir Baru, Ini Sejarah Master Plan '73 yang Dirujuk"
+64982,news,health,0.526,0.355,"Menurut Survei, Penganut Mitos Indonesia Kebal Corona Semakin Berkurang"
+90977,travel,inet,0.526,0.46,Aneka Kapal Pesiar Konsep Berteknologi Canggih
+17695,food,health,0.526,0.369,Habis Minum Kopi Mulas? Bisa Jadi Ini Penyebabnya
+22822,health,hot,0.526,0.093,"Arief Muhammad dan Istri akan Sedekah Program Bayi Tabung, Apa Itu?"
+57299,news,oto,0.526,0.473,"Lampu Motor Tidak Nyala Tak Ditilang, Polri: Presiden Itu Orang Nomor 1 di RI"
+13151,finance,news,0.526,0.355,Alasan Pemerintah Tunjuk Batik Air Jemput WNI di Wuhan
+13957,finance,news,0.525,0.431,"Penghuni Rusun di DKI Tak Kena Sanksi Meski Tunggak IPL, Ini Bahayanya"
+52372,news,health,0.525,0.358,Kisah Pria Berusia 100 Tahun di Inggris yang Puasa Sambil Galang Dana Corona
+65932,news,travel,0.525,0.411,"Pandemi Corona, PHDI Imbau Umat Hindu Sembahyang-Tetap Produktif di Rumah"
+56681,news,travel,0.524,0.439,"Lagi-lagi, Gajah Liar di Aceh Kena Jerat di Kaki"
+43166,inet,hot,0.524,0.339,"Zola Hero, Powerbank dengan Berbagai Standar Fast Charge"
+15613,food,news,0.524,0.0,4 Ide Unik Bersilaturahmi di Masa Pandemi Ala Prestisa
+73277,news,finance,0.524,0.393,Sandiaga Uno-Hotman Paris Bicara Penegakan Hukum di Masa PSBB
+31551,hot,travel,0.524,0.46,"'Mona Lisa' Bisa Tersenyum Lagi, Museum Louvre Kembali Dibuka"
+82054,oto,news,0.524,0.461,"Tolak Aturan Stay at Home, Ribuan Warga Kota Ini Parade Mobil Gelar Demo"
+17635,food,health,0.524,0.467,Apa Benar Minum Teh Bisa Cegah Infeksi Virus Corona?
+86690,travel,sport,0.523,0.433,"Watford yang Indah, Tempat Liverpool Kalah"
+45700,news,food,0.523,0.054,Manfaat Kurma Ajwa atau Nabi yang Berhasil Tumbuh di Ponorogo
+53965,news,oto,0.523,0.454,Jasa Marga Ganti Rugi 7 Mobil yang Pecah Ban Gegara Lubang di Tol Soetta
+11415,finance,travel,0.522,0.475,"Genjot Ekonomi Masyarakat, KKP Kembangkan Desa Wisata Hiu Paus"
+17711,food,news,0.522,0.467,"Keluar Rumah untuk Beli Susu, Pria Ini Dipukuli Hingga Tewas Oleh Polisi"
+21969,health,hot,0.522,0.332,"Seperti Sarah Salsabila, Orang-orang Ini Juga Melelang Keperawanan"
+90234,travel,finance,0.522,0.071,Sektor MICE Indonesia Bisa Rugi Triliunan Rupiah Selama Pandemi
+49400,news,finance,0.521,0.159,"Anggaran MA 2020 Naik Jadi Rp 10,5 Triliun"
+58932,news,oto,0.521,0.341,"Sirkuit Formula E Resmi Diumumkan, Start Balap di Depan Kantor Anies"
+51448,news,finance,0.521,0.003,Ingat! Ojol-Opang di Jakarta Bisa Angkut Penumpang Lagi Hari Ini
+84909,travel,finance,0.521,0.466,"AirAsia Terbang Lagi 19 Juni, Ini Daftar Rute Domestiknya"
+86147,travel,news,0.52,0.304,"Jelang Dibuka Lagi, Ragunan Siapkan Protokol Kesehatan"
+86425,travel,health,0.52,0.157,Cara Bandara Mendukung Petugas Kesehatan di Tengah Wabah Corona
+22243,health,hot,0.519,0.127,"Jalani Karantina di Hotel Bintang Lima, Wanita Ini Malah Merasa Depresi"
+51062,news,hot,0.519,0.467,"Tim Forensik RS Polri Datang, Autopsi Anak Karen Pooroe Dimulai"
+90049,travel,health,0.518,0.454,Seperti Inikah Rasanya Berjemur di Pantai Masa Depan?
+18869,health,travel,0.518,0.008,"Pulang Liburan dari Luar Negeri Disarankan Isolasi Diri, Begini Caranya"
+18027,food,hot,0.518,0.431,"Nongkrong di Resto-Bar Saat Pandemi Corona, Jungkook 'BTS' Dikritik"
+22781,health,news,0.517,0.244,Tenaga Medis Jadi Prioritas Rapid Test Corona Tahap Pertama
+44599,inet,travel,0.517,0.447,Potret Fenomena Alam yang Lucu dan Membingungkan
+22750,health,travel,0.517,0.255,"Diduga Terinfeksi dari Pemiliknya, Kucing di Belgia Ini Positif Corona"
+32483,hot,finance,0.517,0.449,Bisnis Restoran Augie Fantinus Hancur Gara-gara Corona
+85556,travel,finance,0.517,0.117,"Trump Mau Perluas Travel Ban, Bagaimana dengan Indonesia?"
+85089,travel,finance,0.517,0.046,Di Rumah Saja? Kembangkan Diri Lewat Cara Ini
+18567,health,news,0.516,0.102,Canggih! RAISA Siap Bantu Tim Medis Tangani Pasien Corona
+48750,news,travel,0.515,0.484,"Ingin Ada Wisata Malam, Pemko Medan Akan Sulap Kesawan Seperti Malioboro"
+14613,food,health,0.515,0.161,Kenapa Air Mineral Punya Rasa Manis atau Asam?
+57117,news,finance,0.515,0.41,Begini Suasana Penggeledahan Rumah Eks Dirkeu Jiwasraya Hary Prasetyo
+81110,oto,travel,0.515,0.307,Keren Banget SPLU di Inggris
+35087,hot,news,0.515,0.277,"Sesama Keturunan Maluku, Pelapor Akan Maafkan Andre Taulany?"
+21253,health,inet,0.515,0.236,Pria Ini Gunakan Pakaian Astronaut Untuk Lindungi Diri dari COVID-19
+36246,hot,finance,0.515,0.119,Yang Baru di CGV Saat New Normal: Kursi Berjarak hingga Wajib Masker
+43335,inet,travel,0.514,0.34,Pembunuh Sadis Instagrammer Cantik Dipenjara 9 Tahun
+4779,finance,inet,0.513,0.485,"Berkat Telkomsel, Laba Telkom Tembus Rp 18,6 T"
+88520,travel,news,0.513,0.48,Seperti Ini Cantiknya Alun Alun Kota Cilegon di Pagi Hari
+2583,finance,news,0.513,0.486,RUU Cipta Kerja Bakal Dibahas 7 Komisi di DPR
+18681,health,hot,0.512,0.094,"Sukses Turunkan Berat Badan 9 Kg, Artis Cantik Cut Memey Bagikan Tipsnya"
+70498,news,sport,0.512,0.385,Viral Tes Corona di Rumah Jerry Lo Dihadiri Ketum PSSI Komjen Iriawan
+20861,health,news,0.512,0.465,"Kasus Bocah 4 Tahun Diculik Pedofil Terungkap, Ini Kata Psikolog"
+58126,news,finance,0.512,0.482,Tok! MK Tolak Gugatan Guru Honorer yang Mimpi Bisa Ikut Tes CPNS
+69071,news,inet,0.512,0.472,Kadiskominfo Ungkap 3 Fakta Kota Depok dan Virus Corona
+48866,news,hot,0.512,0.469,Lucinta Luna Berterima Kasih kepada Polisi yang Menangkapnya
+9835,finance,inet,0.511,0.458,"Belum Meluncur, Penampakan Uang Virtual China Bocor Duluan"
+21857,health,news,0.511,0.295,"Lawan Virus Corona, Kemenkes Malaysia dan Singapura Bentuk Komite Bersama"
+84367,sport,hot,0.511,0.21,Karena Fitriani Sering Ragu dengan Kemampuannya Sendiri
+65485,news,finance,0.51,0.29,"Jokowi: Ingat! Yang Kita Larang Mudik, Bukan Transportasinya"
+88628,travel,news,0.51,0.346,China Tak Ingin Lagi Ada Gedung Pencakar Langit Setinggi 500 Meter
+81477,oto,inet,0.51,0.268,"Bisa Dicontoh, Pengemudi Pakai Earphone Dirazia di India"
+79098,oto,news,0.51,0.483,"Detik-detik Tesla Tabrak Truk Terguling di Tengah Tol, Fitur Keselamatan Diduga Gagal"
+56499,news,oto,0.51,0.475,Pihak SPBU Jl Pramuka Ganti Rugi Kendaraan yang Rusak Akibat Bensin Isi Air
+90813,travel,inet,0.509,0.424,Hewan-hewan 'Berwajah' Manusia yang Sudah Bikin Heboh
+88090,travel,finance,0.508,0.02,Berburu Pernak-pernik Imlek dan Kulineran di Pasar Lama Tangerang
+20488,health,news,0.508,0.044,dr. Erlina Burhan Miris Tim Medis Dituduh Jadikan Corona Lahan Bisnis
+85954,travel,finance,0.508,0.219,"Ke Genting Highland, Jangan Lupa Mampir di Spot Ini"
+57339,news,hot,0.507,0.085,Erdogan dan Mesut Oezil Terpilih Jadi Figur Muslim Terbaik 2019
+11709,finance,news,0.507,0.4,Freeport: Karyawan yang Meninggal karena Corona Ada Penyakit Kronis
+30065,hot,travel,0.506,0.464,"Usai 3 Bulan Lockdown, Museum Seni di Italia Mulai Buka Kembali"
+81943,oto,inet,0.506,0.475,"Waduh, Situs Honda Global Diserang Hacker"
+3902,finance,news,0.506,0.432,Catat! Relaksasi PSBB Akan Berlaku Buat Daerah Ini
+85227,travel,finance,0.506,0.423,"Wah, Cuma Modal Rp 30 Ribu Kamu Bisa ke Santorini Lho!"
+41701,inet,hot,0.506,0.027,"Bikin Mager, Akhir Pekan Jadi #HariRebahanNasional"
+46660,news,oto,0.506,0.493,Anggota DPRD Sumbar yang Kendarai Mobil Saat Mabuk Pakai Pelat Palsu
+31327,hot,news,0.505,0.089,Kocak! Cara Srimulat Hidup Bersih Cegah Corona ala Hari Prast
+76485,news,travel,0.505,0.489,Inovasi Pengelolaan Sampah Tingkatkan Sektor Wisata di Semarang
+68687,news,inet,0.504,0.045,Bakti Anak Tak Terpisah oleh Jarak
+12502,finance,travel,0.504,0.48,"Penerbangan Komersial Bandara di DIY Disetop, Kargo Tetap Buka"
+37289,hot,news,0.504,0.414,Reaksi Selebriti Usai Presiden Trump Lolos dari Pemakzulan
+14319,food,hot,0.503,0.496,"Galeri Foto Imut! Ini Graciella Abigail, Aktris 'Miracle in Cell No.7' Saat Tiup Kue Ultah"
+67039,news,health,0.503,0.258,"'Harvard' Sebut Corona Seharusnya Sudah Masuk RI, Menkes: Itu Menghina"
+22898,health,inet,0.503,0.449,Ilmuwan UI Teliti Jambu Biji untuk Menghambat Virus Corona
+72718,news,hot,0.503,0.149,Dedy Susanto Jawab Kabar Menghilang dari Instagram
+9399,finance,news,0.503,0.465,"Anies Minta Ada Parkir Sepeda di Perkantoran, Pengusaha: Belum Bisa"
+64268,news,travel,0.502,0.13,Ramai-ramai Pulang Kampung Via Bandara karena Celah Aturan Menganga
+16453,food,hot,0.502,0.459,"Punya Tubuh Langsing, Seolhyun AOA Pamerkan Menu Dietnya!"
+22615,health,finance,0.502,0.408,Deretan Kebiasaan yang Bakal Jadi New Normal Saat WFH Berakhir
+80624,oto,news,0.502,0.486,"Dua Hari Pertama Operasi Ketupat, Polisi Usir 8.000 Lebih Pemudik di Jawa-Sumatera"
+41217,inet,travel,0.501,0.31,Bosan di Rumah? Yuk Ikutan Kursus Fotografi Online Gratis
+23288,health,food,0.501,0.489,"Yuk Kenali Manfaat 'Si Kenyal' Cincau, Menu Favorit Untuk Berbuka Puasa"
+21675,health,news,0.5,0.498,"Sudah 2 Ribu Pasien Corona di Indonesia Meninggal, Jatim dan DKI Terbanyak"
+85344,travel,oto,0.5,0.495,"Foto: Seru Abis, Naik Mobil Buggy Keliling Kebun Apel Malang"
+4587,finance,news,0.5,0.47,Freeport Buka Laboratorium Periksa Corona di Papua
+19813,health,inet,0.499,0.415,China Investigasi Kematian 'Whistle Blower' Virus Corona dr Li Wenliang
+17406,food,inet,0.499,0.241,"Saat Pandemi COVID-19, Permintaan Kopi di Eropa dan Amerika Melonjak"
+86674,travel,finance,0.499,0.216,"Ada Pegawainya yang Positif Corona, Grand Canyon AS Ditutup"
+90394,travel,news,0.499,0.258,Kisah Misterius Menara Terbalik di Portugal
+61220,news,hot,0.498,0.211,Ibn Haitsam sebagai Bapak Optik
+58260,news,finance,0.498,0.449,Program Berbagi Berkah MyPertamina Diperpanjang hingga Juli 2021
+49843,news,hot,0.497,0.26,"Gratis Ganti Buku Nikah yang Rusak atau Hilang Kena Banjir, Ini Syaratnya"
+49678,news,finance,0.496,0.383,Berlanjutnya Pembatasan Sosial Ibu Kota demi Transisi Aman dari Corona
+86913,travel,inet,0.496,0.04,Mengerikan! Kapal Pesiar Terseret Angin Kencang
+19301,health,food,0.495,0.479,11 Manfaat Madu Saat Puasa
+16029,food,health,0.493,0.465,Ngemil Sehat Dengan Memperhatikan 5 Hal Penting Ini
+6336,finance,news,0.492,0.407,"Kemenhub Revisi Batas Maksimum Transportasi Umum, Ini Rinciannya"
+26870,hot,news,0.492,0.428,"Alami Fraktur di Kaki Kanan, Cucu SBY Belajar Jalan Pakai Tongkat"
+89983,travel,news,0.49,0.265,"Air Sungai Surut, Stonehenge Spanyol Muncul Lagi Setelah 60 Tahun Terendam"
+66253,news,finance,0.49,0.4,"Yusril: Utamakan Nyawa Rakyat Hadapi Corona, Ekonomi Nomor Dua"
+72325,news,travel,0.49,0.44,Bandara Ngurah Rai Berlakukan Jalur Khusus Penumpang dari Korsel Imbas Corona
+68849,news,health,0.489,0.364,5 Ibadah yang Bisa Dilakukan saat Harus di Rumah untuk Cegah Virus Corona
+86173,travel,news,0.489,0.215,Tak Ada Lagi Gaung Salat Bersama di UEA
+87230,travel,food,0.489,0.076,"Corona Mewabah, Influencer China Sesali Video Makan Kelelawar"
+58859,news,sport,0.489,0.1,"Banyak yang Desak Formula E Jakarta Ditunda Gegara Corona, Ini Kata Panitia"
+85470,travel,inet,0.488,0.316,"Kasihan, Hewan-hewan Cari Makan di Jalan karena Virus Corona"
+17901,food,hot,0.488,0.477,Sultan! Tasya Kamila dan Kim Kardashian ke Luar Negeri karena Ngidam Makanan
+21410,health,news,0.487,0.396,"Tingkat Kematian Corona RI 8,4 Persen, Masih 2 Kali Lipat Rata-rata Dunia"
+40501,inet,news,0.487,0.004,Wanita Ini Tularkan Virus Corona ke 37 Orang
+86409,travel,news,0.484,0.031,"Spesies Ular Baru Ditemukan di India, Diberi Nama Pendiri Hogwarts"
+19258,health,news,0.484,0.166,"Salip China, Angka Kematian Akibat Corona di Spanyol Capai 3.434 Orang"
+46609,news,health,0.484,0.472,"Pakar Penanganan COVID-19 Sebut Corona Bisa Selesai Sebulan, Ini Caranya"
+43661,inet,travel,0.483,0.068,Potret Polusi Udara Negara Sebelum dan Setelah Lockdown
+16234,food,finance,0.482,0.086,Rencana Buwas Bangun Sekolah untuk Lahirkan Banyak Ahli Kopi
+40247,inet,news,0.482,0.092,Profesor Ini Peringatkan Virus Corona Sangat Menular
+87244,travel,health,0.482,0.458,Jepang dan Kebiasaan Tidur di Tempat Umum
+79726,oto,finance,0.481,0.049,"Dilarang Angkut Orang, Ojol Usul Dijadikan Pengantar Bantuan Sosial ke Masyarakat"
+51867,news,health,0.481,0.277,Kondisi Membaik Menhub Budi Karya yang Sebarkan Seruan Lawan Corona
+15360,food,travel,0.481,0.37,"5 Pasar Tradisional Unik di Jawa Tengah, Berlokasi di Kebun Bambu hingga Gunung!"
+29998,hot,food,0.481,0.117,Awal Mula Narji Tanam Sayur dan Buah hingga Berdayakan Warga
+41005,inet,health,0.48,0.197,Ilmuwan Peringatkan Virus Corona Bisa Tulari Gorila dan Orang Utan
+30936,hot,news,0.48,0.429,"Kecelakaan, Mobil Kang Ji Young eks KARA Ditabrak Pengemudi Mabuk"
+11146,finance,news,0.479,0.153,"Lewat Indonesia Mall, 30 Ribu Pelaku UMKM Didorong Go Online"
+21010,health,food,0.477,0.152,"Tak Perlu Khawatir, 5 Macam Bentuk Puting Ini Normal Dimiliki Wanita"
+40842,inet,finance,0.477,0.029,Kapal Selam Nuklir Rusia 'Dikalahkan' Corona
+83312,sport,oto,0.476,0.466,"Valentino Rossi, Kalau Masih Enjoy Teruslah Balapan!"
+25287,hot,inet,0.476,0.312,Foto Tara Basro Langgar UU ITE? Ini 2 Komentar Kominfo dalam 2 Hari
+31579,hot,health,0.476,0.302,Pakar Medis 'Contagion' Positif Corona
+90362,travel,inet,0.476,0.272,Inilah Pentagon-nya Indonesia
+48221,news,travel,0.475,0.048,"Pandemi Corona, Penumpang KA Bandara Diwajibkan Pakai Masker Mulai 12 April"
+41658,inet,finance,0.475,0.329,Gojek Siap Bantu Penggunanya Biar Nggak Ada yang Kena Tipu Lagi
+5500,finance,news,0.474,0.017,Menteri PPN Hadiri Sustainable Business Awards
+84187,sport,travel,0.474,0.09,"Kabut Pekat di Lokasi Kecelakaan Kobe Bryant, Kenapa Helikopter Nekat Terbang?"
+88238,travel,news,0.473,0.089,Asosiasi Rekreasi Keluarga Indonesia Imbau Anggotanya Tutup Sementara
+79247,oto,news,0.472,0.443,"Kendarai Jeep Wrangler Rubicon, Bupati Karanganyar Gagal Nanjak"
+23256,health,news,0.471,0.447,"PSBB Mulai Dilonggarkan, IDAI Anjurkan Siswa Tetap Belajar dari Rumah"
+50392,news,health,0.47,0.419,"Ditetapkan Menkes, Ini Daftar 12 Laboratorium Pemeriksa COVID-19"
+88571,travel,hot,0.469,0.154,"Kenalkan Ini Zonkey, Blasteran Zebra dan Donkey"
+16278,food,hot,0.467,0.347,"Gara-gara Virus Corona, Aktor Nicholas Tse Tutup Toko Kue Miliknya"
+13119,finance,news,0.466,0.192,"Instruksi Jokowi, Kemenhub Larang Maskapai Terbangi China"
+12390,finance,news,0.466,0.462,"Jadi Ketua Dewan ICO, RI Tekad Selesaikan Krisis Harga Kopi Global"
+73714,news,health,0.466,0.452,Heboh Perempuan Panjat Atap Gelanggang Olahraga Gegara Takut Tes Corona
+88508,travel,news,0.465,0.212,"Cegah Penularan Corona, 10 Negara Ini Ubah Cara Memberi Salam"
+84061,sport,finance,0.465,0.24,"Dihajar Gaethje 100 Kali, Tulang Rongga Mata Ferguson Retak"
+43384,inet,travel,0.465,0.035,Mau Tetap Kompak dengan Teman Walau Berjarak? Begini Caranya
+61226,news,travel,0.464,0.339,Maaf Garuda Indonesia untuk PMI yang Telantar di Abu Dhabi
+52771,news,finance,0.463,0.093,"Jaga Perekonomian, 4 UMKM Mitra Grab Tetap Jualan di Tengah COVID-19"
+5626,finance,travel,0.463,0.368,Kijang Bikin Batu Akik Tembus Amerika hingga Eropa
+41336,inet,finance,0.463,0.005,Kaesang Pangarep Digandeng Sinar Mas Bikin Pelatihan Coding
+19697,health,news,0.463,0.381,3 Provinsi di Indonesia Ini Paling Rentan Penularan Virus Corona
+4379,finance,news,0.462,0.304,"SIUP Online, Begini Syarat dan Cara Mengurusnya"
+25079,hot,inet,0.461,0.43,Keren! Feby Febiola Bantu Promosikan Usaha Kecil Gratis di Instagram
+82698,sport,oto,0.461,0.08,"Pindah ke Hertha Berlin, Piatek Pilih Nomor 7"
+11552,finance,travel,0.46,0.278,"Profil Tony Fernandes, Bos AirAsia yang Mundur Terkait Kasus Suap"
+74415,news,hot,0.459,0.437,"Prison Break Tahanan Narkoba, Ikat Sarung Lompat Jendela"
+6342,finance,news,0.459,0.456,Fadli Zon CurhatÂ Tagihan Listriknya Membengkak
+25117,hot,news,0.459,0.012,"Ibu Jokowi Meninggal, Deretan Artis Berduka hingga Suntik Semangat Perangi Corona"
+27211,hot,news,0.458,0.332,Mendiang Muhamad Sunjaya Akan Dimakamkan di TPU Sirnaraga Bandung
+2539,finance,travel,0.458,0.424,Begini Skenario New Normal Penumpang di Kapal Feri
+18840,health,news,0.458,0.152,"Disinggung Menkes Terawan, Ini Arti 'Self Limiting Disease'"
+6974,finance,news,0.457,0.057,50 Tahun Jamkrindo untuk Indonesia
+58904,news,health,0.456,0.032,Menilik Cara Jitu Vietnam Bikin Corona Mati Kutu
+89890,travel,finance,0.456,0.368,"Wanita Ini Tersesat di Singapura, Eh Dikasih Uang Buat Naik MRT"
+79648,oto,finance,0.455,0.159,"Beli Xpander Bunga 0%, Khusus untuk Tenaga Medis Pejuang COVID-19"
+90385,travel,health,0.455,0.146,"Viral Flamingo Berantem Sampai Berdarah-darah, Padahal Lagi Menyusui"
+81737,oto,food,0.454,0.076,"Polisi Malaysia Kesal, Warganya Keluyuran Cuma untuk Beli Rokok dan Mie Instan"
+46138,news,health,0.453,0.4,"Kebijakan Bikin Penumpang Antre, MRT Jelaskan Risiko Penularan di Ruang Ber-AC"
+32927,hot,inet,0.453,0.434,"Sebentar Lagi, Tren Produksi Musik Tanah Air di Era Digital"
+17596,food,health,0.452,0.366,"Sebut Nasi Padang Penyebab Virus Corona, Pria Ini Minta Maaf"
+90935,travel,food,0.451,0.314,Keluarga Gajah Cari Makan Sampai ke Jalanan Malaysia
+2807,finance,news,0.451,0.439,"Sempat Ditutup karena Banjir, Bandara Halim Kini Beroperasi Normal"
+53648,news,travel,0.45,0.276,15 SPBU di Yogyakarta Disemprot Disinfektan
+83605,sport,hot,0.45,0.292,Kata Melati Daeva Soal Kecocokan Main di Eropa
+87499,travel,food,0.45,0.053,"Kain Sutra Terbuat dari Ulat Sutra, Begini Cara Membuatnya"
+22165,health,hot,0.449,0.424,Ini Cerita Mereka yang Pernah Jalani 'Tes Corona' Mandiri
+90335,travel,inet,0.449,0.339,Kisah Backpacker Lolos dari Predator Seksual Saat Lockdown
+80735,oto,finance,0.446,0.3,Astra Auto Fest 2020 Resmi Dibuka
+85687,travel,finance,0.445,0.189,Cara Simpel Bandara 'Menguras' Uang Kamu
+75651,news,health,0.443,0.229,"Darurat Corona, RI Perlu Terapkan Kondisi 'Seperti Lockdown'"
+65262,news,hot,0.438,0.196,Saat Kaesang Tahan @digeeembok 'Kuliti' Penyeru Boikot Kemripik
+21066,health,news,0.437,0.406,"Diduga Sengaja Sebarkan Corona, Gadis 18 Tahun Dianggap Teroris"
+22640,health,news,0.434,0.398,"Anak 15 Tahun Tewas Karena Vape di AS, Jadi Korban Termuda"
+19007,health,news,0.434,0.43,"Bertambah Lagi, Dokter RI Meninggal dalam Status PDP Corona"
+40133,inet,health,0.431,0.21,"Video Viral Saat Bangunin Orang Sahur, Paling Ramai Mimi Peri"
+72414,news,finance,0.431,0.308,"Soal Peringatan Australia, Ini Perbandingan Tes Corona RI dengan China dkk"
+80750,oto,finance,0.431,0.09,Apa Kabar Parkir Meter Bikinan Ahok yang Kini Diwariskan ke Anies?
+50183,news,hot,0.43,0.393,"Bicara 'Anak Dipaksakan 2024', Mega Sindir Siapa?"
+80179,oto,inet,0.43,0.197,"Anti Mainstream, KTM Malah Tambah Karyawan Baru Saat Pandemi"
+41700,inet,travel,0.43,0.029,Yuk Simak Proses Ilmiah Terbentuknya Aurora!
+10638,finance,inet,0.429,0.028,"Penumpang/Pengemudi Grab Tak Pakai Masker, Order Bisa Dibatalkan"
+22697,health,news,0.426,0.139,Perusahaan Rokok Klaim Punya Vaksin untuk Corona dari Tembakau
+321,finance,news,0.426,0.129,"Mulai Langka, Beli Masker di New York Dibatasi 1 Pcs/Orang"
+67509,news,travel,0.424,0.406,"Sudah Salurkan 800 APD, tiket.com Buka Donasi Fase Kedua"
+80985,oto,hot,0.423,0.153,Kopdar Awal Tahun FK3O
+70217,news,inet,0.423,0.37,Salut! Sekelompok Mahasiswa Kembangkan Ventilator Berbasis IoT
+48370,news,finance,0.422,0.35,CT Corp Dukung Pembangunan RS Infeksi Airlangga dan RSCM Jakarta
+87117,travel,health,0.421,0.051,"Italia Lockdown, Banyak Warga Tak Bisa Hadiri Pemakaman Keluarga"
+903,finance,travel,0.421,0.248,"Di Singapura, Pengusaha Tak Terapkan Work From Home Bisa Dipenjara"
+52496,news,inet,0.42,0.252,Mau Gadget Baru? Yuk Ikutan Kuis 'THR Detik Ini Juga Bersama Smartfren'
+67458,news,finance,0.42,0.017,Jangan Mengibliskan Malaikat!
+43840,inet,sport,0.42,0.125,"Di Rumah Aja, FIFA 20 Obati Kangen Pertandingan Sepakbola"
+42977,inet,travel,0.42,0.313,Airy Rooms Resmi Umumkan Berhenti Operasi
+10506,finance,travel,0.42,0.305,Gudang Amazon di Prancis Dibuka Kembali
+83673,sport,health,0.42,0.195,Kisah Carmen Electra-Dennis Rodman Bercinta di Lapangan Bulls
+45024,inet,news,0.419,0.003,"Viral, Kakek Kehabisan Roti Akibat Panic Buying Pandemi Corona"
+24879,hot,news,0.419,0.364,"Kartika Berliana Ibarat Rumput Liar, Habis Terinjak Lalu Tumbuh"
+87460,travel,news,0.418,0.181,"Lahir di Tengah Corona, Dua Puma Diberi Nama Pandemic dan Quarantine"
+42876,inet,travel,0.417,0.328,"Ayo, Rek! Saling Menyemangati Lewat #SurabayaWani"
+43516,inet,news,0.415,0.182,Ingin Miliki Secuil Bebatuan Bulan? Siapkan Kocek Rp 36 Miliar
+42648,inet,health,0.414,0.375,Olahraga Sehat Sambil Bermain
+52621,news,oto,0.411,0.311,"Wacana Pembatasan Motor, Menhub: Nanti Kalau Angkutan Massal Sudah Bagus"
+21143,health,travel,0.41,0.281,Potret Kesibukan Petugas Ambulans COVID-19 di Inggris
+74270,news,finance,0.41,0.302,Video Menhub Sapa Presiden dari Rumah Sakit
+50532,news,health,0.409,0.277,"10 Kisah Teladan dari Siti Khadijah, Wanita yang Dinantikan Surga"
+86137,travel,finance,0.409,0.045,7 Cara OYO Bergerak Menuju New Normal
+12976,finance,inet,0.409,0.355,12 Hal Kecil yang Bikin Makin Produktif di Kantor
+89029,travel,news,0.406,0.029,Provider dan Fasilitator Outbond Banting Setir Gegara Virus Corona
+27263,hot,news,0.405,0.392,Apa yang Terjadi Kalau Spider-Man Jadi Profesor?
+30941,hot,news,0.405,0.142,'365: Repeat the Year': Upaya Manusia Melawan Takdir
+53483,news,health,0.405,0.325,Satu Lagi Kontroversi Presiden Brasil dalam Hadapi Pandemi
+84522,sport,hot,0.404,0.276,"Ikut Jadi Korban Banjir, Gloria Widjaja: Tak Sampai Masuk Rumah"
+78578,oto,food,0.404,0.019,"Intip Isi Kereta Pribadi Kim Jong Un: Wanita Cantik, Laptop MacBook, dan Wine Mahal"
+72465,news,travel,0.403,0.108,Australia Sebut Indonesia Punya Keterbatasan Tes Corona
+80277,oto,news,0.403,0.386,Sultan Bermasker di Alphard Bagi-Bagi Duit ke Ojol
+60782,news,hot,0.401,0.193,Kisah Perawat Tak Jumpa Orang Tua demi Berjuang Lawan Corona
+6139,finance,inet,0.401,0.092,Ini Dia Pekerjaan Baru yang Muncul di Tengah Merebaknya Corona
+50950,news,finance,0.401,0.14,"Besok Diprediksi Dokter Melahirkan, Ibu Ini Tetap Semangat Ikut Tes CPNS"
+13851,finance,inet,0.4,0.009,6 Tips Saat Kerja di Rumah Sambil Pegang Bocah
+81962,oto,finance,0.399,0.17,"Alphard Ini Panjangnya 6,5 Meter, Muat Angkut Peti Jenazah"
+86018,travel,finance,0.399,0.201,"Jangan Buru Penyu Demi Vitalitas, Khasiatnya Nggak Beda Jauh Telur Ayam"
+76158,news,inet,0.398,0.177,Jangan Lupa! Ini Waktu yang Tepat untuk Membayar Zakat
+88601,travel,inet,0.396,0.331,Dominasi Gedung Pencakar Langit China dalam Foto
+42974,inet,food,0.396,0.136,Razer Sebar Masker Gratis Lewat Vending Machine
+34020,hot,travel,0.395,0.325,Asik! Gundala Akan Ada Versi Animasi yang Cocok untuk Anak-anak
+19863,health,news,0.395,0.002,10 Alat Kontrasepsi Hormonal dan Non Hormonal
+5059,finance,oto,0.395,0.192,"Tak Hanya Penumpang, Bus Bisa Angkut Barang Selama Corona"
+14334,food,finance,0.394,0.307,Restoran Mewah di Dalam Butik Louis Vuitton Osaka Akan Buka Bulan Depan
+13620,finance,oto,0.393,0.187,Brantas Abipraya Sediakan Rumah Mulai Rp 200 Jutaan
+22125,health,news,0.393,0.2,"Jokowi Pikirkan Skenario Longgarkan PSBB, Ini Syarat Amannya"
+21919,health,news,0.392,0.059,"Perkenalkan A-spot, Titik Sensitif yang Tak Kalah Eksplosif Dibanding G-spot"
+86570,travel,news,0.392,0.232,"Kasihan, Jutaan Tangkai Bunga di Belanda Dimusnahkan Gegara Corona"
+82281,sport,finance,0.391,0.274,Legenda Bulutangkis Tati Sumirah Tutup Usia
+60449,news,inet,0.389,0.26,Dana Desa Bisa Digunakan untuk Tanggulangi Banjir
+7445,finance,travel,0.385,0.102,Gemas! Masker Bertema Kartun Disney Dijual Seharga Rp 298 Ribu
+75340,news,hot,0.384,0.188,Tak Ada Sesal dari Reynhard Sinaga
+80110,oto,health,0.383,0.142,"Ada Baterainya, Sepeda Buatan Karawang Tak Perlu Digowes"
+86707,travel,health,0.382,0.131,"Panas Virus Corona, Presiden Jokowi Masih Cari Wisman?"
+88561,travel,hot,0.38,0.374,"Warga Belanda Tak Suka Tutup Tirai Jendela, Pamer atau...?"
+45570,news,health,0.38,0.299,"Jokowi: Dunia Berjuang Bebas dari Corona, 4,4 Juta Orang Terinfeksi"
+10655,finance,inet,0.379,0.228,Orang Super Kaya Ini Punya 3 Tips Kelola Duit Saat Corona
+14802,food,health,0.378,0.361,Ini Alasan Mengapa Orang China Suka Minum Air Panas
+43433,inet,sport,0.377,0.239,Artificial Intelligence Fujitsu Jadi 'Asisten' Juri di Kejuaraan Dunia
+46533,news,oto,0.377,0.375,"Pengecualian Perjalanan saat Pandemi, Pengamat: Pemerintah Tidak Tegas"
+23080,health,news,0.376,0.213,"Penuhi Kebutuhan Masker, Pabrik di Australia Beroperasi 24 Jam"
+90365,travel,news,0.372,0.311,"Ada Kampanye #dirumahaja, Kenapa Pemerintah Pusat Tak Larang Mudik?"
+20061,health,news,0.37,0.367,"Imbas Corona, Hand Sanitizer Jadi Buruan di Minimarket"
+4205,finance,news,0.366,0.19,Aktif Lawan Corona lewat Alat Sanitasi
+85276,travel,finance,0.365,0.179,Potret Sepinya M Bloc Space Akibat Wabah Corona
+23050,health,food,0.362,0.349,"Tak Hanya Lezat, Berikut 5 Kandungan Gizi dalam Blewah untuk Buka Puasa"
+88899,travel,health,0.362,0.178,"'Yang Buruk Itu Virus Corona, Bukan Turisnya'"
+42292,inet,hot,0.361,0.332,Tencent Dituding Tak Sengaja Sebut Jumlah Asli Korban Virus Corona
+45257,inet,hot,0.353,0.15,"Dirut KAI Jadi Trending di Twitter, Disebut Ogah Becek Bagai Sultan"
+58855,news,oto,0.351,0.216,"Ini Daftar Pemenang Toyotavaganza Periode Kedua, Cek Namamu di Sini!"
+46987,news,travel,0.35,0.184,Melihat Klinik Kesehatan yang Dibangun Pemerintah Indonesia di Afghanistan
+82172,sport,hot,0.349,0.175,Assist dan Perayaan Gila Alisson Untuk Salah
+20407,health,finance,0.349,0.26,"Catat! Tak Semua Laundry Mau Terima Order Korban Banjir, Ini Alasannya"
+2776,finance,travel,0.346,0.147,"Korban Banjir Dapat Diskon Hotel Rp 200 Ribu, Ini Caranya!"
+18926,health,food,0.346,0.239,"Tangani Virus Corona, Perawat Ini Cium Anaknya dari Balik Kaca"
+11405,finance,news,0.345,0.254,"Jangan Khawatir, Zakat Digital Tetap Sah Kok!"
+84446,sport,inet,0.343,0.038,Kematian George Floyd dan Bahayanya Serangan ke Leher Manusia
+86387,travel,news,0.343,0.115,"Setelah Dikarantina, Pahlawan Kemanusiaan dari Wuhan Tiba di Jakarta"
+17909,food,hot,0.342,0.201,Kyoto Gion Cafe: Mencicip Gyutan Don Plus Matcha di Ruang Tatami
+63279,news,travel,0.342,0.289,"Cegah Virus Corona, Bandara Sam Ratulangi Manado Disemprot Disinfektan"
+64732,news,travel,0.341,0.219,"Di Tengah Pandemi, Iran Tawarkan Pertukaran Tahanan"
+5975,finance,news,0.338,0.302,"Jangan Coba-coba Antar Pemudik, Bisa Panjang Urusannya Nanti"
+43871,inet,news,0.336,0.283,"Corona Bikin Parno, GoPay Lihat Ada Kemungkinan Peningkatan Transaksi"
+38370,hot,news,0.334,0.293,Ridwan Kamil Pamer Jaket Ala Dilan dan Sepatu yang Dilelang Saat Ini
+86892,travel,health,0.334,0.132,Mengenang Nyamannya Wuhan Sebelum Dikalahkan Virus Corona
+87262,travel,hot,0.332,0.064,"Cegah Corona, Daerah Ini Punya Waktu Khusus Beli Alkohol"
+87256,travel,hot,0.332,0.151,"Museum Ini Tantang Netizen Kreasi Ulang Seni Dunia, Hasilnya Kocak"
+39779,inet,sport,0.331,0.055,"Naik Uber di Washington, Sopirnya Pesepakbola Hakan Sukur"
+54229,news,health,0.33,0.109,BCAÂ Konsisten Berikan Bantuan untuk Perangi COVID-19
+6888,finance,news,0.327,0.114,Cara Kedai Kopi Bertahan di Tengah Pandemi Corona
+42880,inet,finance,0.324,0.207,Ramai-ramai #boikotwikipedia Gara-gara Artikel PKI
+48520,news,inet,0.322,0.098,Saat Tentara AS Selamatkan 30 Ribu Nasionalis China
+67623,news,health,0.321,0.202,Solusi Lockdown dan Antisipasi Efektif
+22812,health,news,0.321,0.276,Ragam Aktivitas Warga Dunia Selama Isolasi Diri Lawan Corona
+3716,finance,oto,0.32,0.22,"Sudah Zaman Digital, Pekerja di Sektor Ini Harus Punya Standar Khusus"
+83305,sport,hot,0.318,0.309,"Dampak Corona, Intensitas Latihan David Jacobs Jadi Berkurang"
+13194,finance,health,0.316,0.266,"Riset Obat Penangkal, Mentan: Nyamuk Aja Takut Apalagi Corona"
+40191,inet,oto,0.314,0.158,"Masker Langka, Orang-orang Pakai Jas Hujan sampai Topeng"
+79809,oto,finance,0.312,0.128,"Heroik, 150 Pekerja Isolasi Diri di Pabrik Supaya Bisa Terus Bikin Alat Kesehatan"
+13011,finance,news,0.311,0.244,"Tower Pertama Sold Out, Tower Kedua Transpark Bintaro Terjual 75%"
+41051,inet,travel,0.31,0.077,Mengapa Mounting Baru Beda Dari Mount DSLR?
+89173,travel,health,0.31,0.023,Jempol! Sekelompok Penyelam Buat Masker dari Limbah Plastik
+90352,travel,health,0.306,0.306,Seperti Apa Proses Pembersihan Kapal Diamond Princess dari Corona?
+2277,finance,oto,0.305,0.263,Limbah Karet Bakal Disulap Jadi Bahan Bakar Nabati
+59760,news,hot,0.303,0.282,"Ini GrabCar Protect, Armada Khusus untuk Hindari Penyebaran Corona"
+1076,finance,hot,0.303,0.181,Brrr! Ini Sensasi Panen Udang Tengah Malam dengan Hasil Belasan Juta
+47796,news,oto,0.299,0.098,Saat Amerika Serikat Menyetop Sementara Operasi Implan Payudara
+67927,news,finance,0.299,0.016,"Produsen Vape Tangguhkan Produk Baru ke Indonesia, Ini Alasannya"
+6174,finance,news,0.295,0.198,"5 Pekerjaan Paling 'Hot"" di Indonesia Versi Nadiem Makarim"
+89573,travel,finance,0.291,0.217,Mengenang Apollo 13... yang Gagal Mendarat di Bulan
+41549,inet,health,0.283,0.261,Mengapa Penetapan Hilal Sering Berbeda? Begini Penjelasan Astronom
+55875,news,finance,0.282,0.241,Hal-hal yang Paling Ditunggu Saat Lebaran Tiba
+83388,sport,news,0.27,0.064,34 Poin Westbrook Tak Mampu Selamatkan Rockets dari Kekalahan
+21202,health,inet,0.267,0.156,Keren! Alat-alat Canggih untuk Atasi Corona Ini Asli Buatan Anak Negeri
+82578,sport,news,0.258,0.231,Gowes Santai 70 KM Bareng Milenial
+39839,inet,finance,0.232,0.19,Ramai-ramai Serukan #GerakanSocialDistancing
+77911,oto,travel,0.231,0.214,Unimog Ini Pecahkan Rekor Pijak Bumi Tertinggi
+84833,travel,food,0.201,0.194,Kocak! Pria Ini Wakili Perasaan yang Bosan di Rumah

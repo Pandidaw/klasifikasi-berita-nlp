@@ -1,0 +1,3 @@
+varian,n_fitur,val_macro_f1,val_accuracy,detik,n_latih,n_uji
+"Pembagian waktu: latih Jan-Apr, uji Mei-Jun (kata 1-2)",40005,0.7915,0.8208,2.1,66737,23364
+Pembagian acak (pembanding): latih/uji dari data yang sama ukurannya,39882,0.8357,0.8648,2.8,66737,23364

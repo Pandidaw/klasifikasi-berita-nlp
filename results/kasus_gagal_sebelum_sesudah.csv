@@ -1,0 +1,10 @@
+sumber,judul,label,pred_v1,conf_v1,pred_v2,conf_v2,status_v2
+test,Kemungkinan Rossi-Lorenzo Duet Lagi di MotoGP,oto,sport,0.9451,sport,0.9861,yakin
+test,Pemasok Tesla Bikin Baterai Mobil Bisa Jalan 2 Juta Kilometer,inet,oto,0.953,oto,0.9754,yakin
+test,"Bioskop Terbuka, Alternatif Nonton Film di Era New Normal",finance,hot,0.9429,hot,0.9363,yakin
+test,"Tak Semua Pasien Positif Corona Dirawat di RS, Ini Penjelasan Pemerintah",health,news,0.9568,news,0.9465,yakin
+test,"Tepis Isu Soal Cerai, Raul Lemos dan KD Pamer Foto Mesra Saat Kulineran",food,hot,0.9357,hot,0.8523,yakin
+umpan_balik,Kemenkes Catat Kasus DBD Meningkat Saat Musim Hujan,health,news,0.7523,health,0.8116,yakin
+umpan_balik,DPR dan Pemerintah Sepakati Anggaran Pendidikan Tahun Depan,news,finance,0.5119,news,0.6744,yakin
+umpan_balik,Kemenkes: Stok Obat Esensial Aman Jelang Nataru,health,finance,0.442,health,0.7578,yakin
+umpan_balik,"Artis Ini Buka Restoran Sushi, Pengunjung Antre Panjang",hot,food,0.8814,food,0.7644,yakin
