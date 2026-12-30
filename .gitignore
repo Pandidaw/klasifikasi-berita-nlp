@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/raw/
+data/corpus_processed.csv
+artifacts/X_*_tfidf.npz
+artifacts/y_*.npy
+.DS_Store
